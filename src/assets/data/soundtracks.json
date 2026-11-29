@@ -1,6 +1,29 @@
 {
   "soundtracks": [
     {
+      "filename": "tomodachi-life-living.jpg",
+      "name": "Tomodachi Life: Living the Dream",
+      "description": [
+        "If there's one thing that Nintendo love putting on this app, it's every single Mii-themed game. So you just know that the entire Tomodachi Life series is represented here.",
+        "The musical direction of this series has always been a WarioWare-style batshit crazy random mix of things, and this is no different, although it's grown up a bit. Gone at the afterthought tracks, like Tomodachi Life's incredible market music, and instead everything is fully fleshed out random shit instead. Just listen to the music for the restaurant 'Tomoria' and you'll see what I mean."
+      ],
+      "platform": "Switch",
+      "topTracks": [
+        "Mii Creation",
+        "Afternoon on the Island",
+        "Where & Wear",
+        "T&C Reno",
+        "Tomoria",
+        "Afternoon Market",
+        "Sky Gazing",
+        "Dating",
+        "Vacation: World Caves Tour"
+      ],
+      "id": "e9b869dc-b86d-4c90-8a9c-04440657ae91",
+      "newsletter": false,
+      "timestamp": "29-11-2026"
+    },
+    {
       "filename": "mario-kart-ds.jpg",
       "name": "Mario Kart DS",
       "description": [
@@ -824,20 +847,6 @@
       "id": "7e82c5a8-7980-4225-8ea9-cae0973d38ef",
       "newsletter": true,
       "timestamp": "28-04-2026"
-    },
-    {
-      "filename": "tomodachi-life-living.jpg",
-      "name": "Tomodachi Life: Living the Dream",
-      "description": [
-        "If there's one thing that Nintendo love putting on this app, it's every single Mii-themed game. So you just know that the new Tomodachi Life is coming on here frame 1. I'm not wowed by the music so far if I'm honest. The previous game had some good deep cuts but these tracks here aren't doing it for me."
-      ],
-      "platform": "Switch",
-      "topTracks": [
-        "Afternoon on the Island"
-      ],
-      "id": "e9b869dc-b86d-4c90-8a9c-04440657ae91",
-      "newsletter": true,
-      "timestamp": "18-04-2026"
     },
     {
       "filename": "animal-crossing.jpg",

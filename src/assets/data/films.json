@@ -1,6 +1,28 @@
 {
   "films": [
     {
+      "filename": "twilight-breaking-dawn-1.avif",
+      "title": "Twilight: Breaking Dawn - Part 1",
+      "description": "Film 4 out of 5 of our journey into the world of Twilight and it's really feeling like work at this point. The films are so over the top and so long and so insipid! The hilarity is fading and being replaced with hanging heads and rolling eyes.",
+      "spoiler": "The whole Bella being pregnant thing is just entirely wild. I hate how Edward is over 100 years old and allows this all to happen. The fade-outs for sex scenes. The implication that Edward's dick is so powerful that he cannot safely have sex. Thank god there's only one of these left.",
+      "year": "2026",
+      "release": "2011",
+      "id": "38a118d4-93b0-4b5a-9d63-0a8eeadcfb03",
+      "newsletter": false,
+      "timestamp": "29-11-2026"
+    },
+    {
+      "filename": "playtime.png",
+      "title": "Playtime",
+      "description": "A super fun comedy from the 60s about a vision of the future consistent of uniform grey buildings, bullshit jobs and absurdity. I would recommend smoking weed for the film. It is maybe half an hour too long though.",
+      "spoiler": "There's a lot of physical comedy which has aged wonderfully. I really like the image of the grey Plattenbau as the symbol of dystopia.",
+      "year": "2026",
+      "release": "1967",
+      "id": "b4aaffee-10df-4722-a475-d471d92d4bd2",
+      "newsletter": false,
+      "timestamp": "29-11-2026"
+    },
+    {
       "filename": "la-bola-negra.webp",
       "title": "La Bola Negra",
       "description": "Gorgeous, sweeping epic all about gay romance during the Spanish civil war. It covers loads of grounds and has many themes. Honestly I think it's the kind of film that you need to see twice. I really liked it.",
