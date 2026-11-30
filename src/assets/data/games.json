@@ -1,6 +1,120 @@
 {
   "games": [
     {
+      "name": "Space Funeral",
+      "vibes": "6",
+      "gameplay": "3",
+      "review": [
+        "A free online game: https://thecatamites.itch.io/space-funeral",
+        "A tiny JRPG which is giving 'Lisa the Painful' in terms of vibes, and so obviously based on Earthbound. Ultimately it was a pretty unpleasant experience."
+      ],
+      "image": "space-funeral.jpg",
+      "platform": "PC",
+      "year": "2026",
+      "release": "2010",
+      "score": 15,
+      "completed": true,
+      "completable": true,
+      "id": "6ad0d01e-28fc-4420-8d62-8d75477551a1",
+      "newsletter": false,
+      "timestamp": "30-11-2026"
+    },
+    {
+      "name": "Samorost",
+      "vibes": "7",
+      "gameplay": "2",
+      "review": [
+        "A free online game: https://amanitadesign.itch.io/samorost-1",
+        "Whimsical point and click adventure. Great if you wanna take drugs."
+      ],
+      "image": "samorost.png",
+      "platform": "PC",
+      "year": "2026",
+      "release": "2003",
+      "score": 15,
+      "completed": true,
+      "completable": true,
+      "id": "de7a66ed-31bc-4a1f-9847-523b36e78b1d",
+      "newsletter": false,
+      "timestamp": "30-11-2026"
+    },
+    {
+      "name": "Alien Caseno",
+      "vibes": "8",
+      "gameplay": "1",
+      "review": [
+        "A free online game: https://fisho.itch.io/alien",
+        "Super chill little museum experience for aliens. This game is made special by the song choices."
+      ],
+      "image": "alien-caseno.png",
+      "platform": "PC",
+      "year": "2026",
+      "release": "2017",
+      "score": 15,
+      "completed": false,
+      "completable": false,
+      "id": "6e4f14dc-d2e8-4a98-abe2-aba464bc0019",
+      "newsletter": false,
+      "timestamp": "30-11-2026"
+    },
+    {
+      "name": "Murder Dog IV: Trial Of The Murder Dog",
+      "vibes": "8",
+      "gameplay": "3",
+      "review": [
+        "A free online game: https://thecatamites.itch.io/murder-dog-iv-trial-of-the-murder-dog",
+        "A game about a legal trial against an unknowable entity known as the Murder Dog. You can defend him, but should you? Takes about 15 minutes, loved it."
+      ],
+      "image": "murder-dog.png",
+      "platform": "PC",
+      "year": "2026",
+      "release": "2011",
+      "score": 15,
+      "completed": true,
+      "completable": true,
+      "id": "19a31be9-e6fb-454a-a0e5-94e26b6f98a2",
+      "newsletter": false,
+      "timestamp": "30-11-2026"
+    },
+    {
+      "name": "Bernband",
+      "vibes": "8",
+      "gameplay": "1",
+      "review": [
+        "Learning about free online games I played this, available here: https://gamejolt.com/games/bernband/34864",
+        "It's a walking simulator where you check out a cool city. You can enjoy spending 15 minutes there for sure. I smoked weed before this and don't regret it."
+      ],
+      "image": "bernband.webp",
+      "platform": "PC",
+      "year": "2026",
+      "release": "2014",
+      "score": 15,
+      "completed": false,
+      "completable": false,
+      "id": "09a9d26a-cdfa-4160-9c61-4c7c73d1a9a8",
+      "newsletter": false,
+      "timestamp": "30-11-2026"
+    },
+    {
+      "name": "Battle Draw",
+      "vibes": "5",
+      "gameplay": "5",
+      "review": [
+        "A fun little browser game available here: https://neal.fun/battle-draw/",
+        "You can create little armies of animals and pit them against each other. It's great for like 15 minutes!"
+      ],
+      "image": "battle-draw.PNG",
+      "platform": "PC",
+      "year": "2026",
+      "release": "2026",
+      "score": 15,
+      "completed": false,
+      "completable": false,
+      "id": "1e620b40-b047-43a5-a90b-eddb81e8cc75",
+      "newsletter": false,
+      "timestamp": "30-11-2026"
+    },
+    {
       "name": "The Legend of Zelda: Ocarina of Time",
       "vibes": "10",
       "gameplay": "10",
