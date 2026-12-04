@@ -1,6 +1,78 @@
 {
   "soundtracks": [
     {
+      "filename": "pokemon-pokopia.png",
+      "name": "Pokémon Pokopia",
+      "description": [
+        "This soundtrack was unexpected! It's giving Animal Crossing and Pikmin combined, although maybe not with quite as much special sauce as those. For a cozy game about menial tasks I guess it makes sense to have this stripped back minimal arrangements with an ambient, peaceful vibe. I think it teeters dangerously into AI generated background music territory, and after listening to the full 5 hours of different variations of all the tracks, I'm well and truly tired of it already. But I can totally see a generation of young gamers hearing this music over and over and it becoming to them what Animal Crossing Wild World's soundtrack is to me.",
+        "I really appreciate how the entire soundtrack is new, but constantly makes reference to the Pokemon Red & Blue soundtrack in subtle ways. You'll find yourself whistling along as you play, for sure. It's familiar and nostalgic.",
+        "Also, this soundtrack is prolific, like there are very different versions of each track for four different evolutions of each area, plus day, night and clear, rainy versions. And the variations are significantly different from one another! Special shoutouts to the hidden bossa nova gem in Bleak Beach Night 3."
+      ],
+      "platform": "Switch 2",
+      "topTracks": [
+        "Meeting Professor Tangrowth - Until Late Night",
+        "Withered Wasteland (Day 4 - Clear)",
+        "Bleak Beach (Day 2 - Clear)",
+        "Bleak Beach (Night 3 - Clear)",
+        "Bleak Beach (Night 3 - Rainy)",
+        "Rocky Ridges (Day 4 - Clear)",
+        "Rocky Ridges (Night 3 - Clear)",
+        "Rocky Ridges (Night 4 - Clear)",
+        "Sparkling Skylands (Night 4 - Clear)",
+        "Palette Town (Day 4 - Clear)",
+        "Cloud Island (Day 2 - Clear)",
+        "Dream Island 2",
+        "Dream Island 3",
+        "Dawn",
+        "Meeting Peakychu",
+        "Initiation Challenge Complete",
+        "To New Beginnings"
+      ],
+      "id": "fed9d983-5b67-4db3-871f-f35aee1063c0",
+      "newsletter": false,
+      "timestamp": "03-12-2026"
+    },
+    {
+      "filename": "kirby-forgotten.avif",
+      "name": "Kirby and the Forgotten Land",
+      "description": [
+        "When they first released this soundtrack it only had 23 tracks, but in August 2025 they updated it with the full tracks. Then in the year of our lord 2026 they actually did the DLC as well. Well, coming back to this soundtrack again and again isn't a bad thing because it slaps.",
+        "This is an excellent soundtrack! The composers pour so much love into Kirby soundtracks. Each level's music has some nod to some earlier songs, like 'Abandoned Beach' to Float Islands or 'Northeast Frost Street' to Rainbow Resort and as a diehard Kirby fan I fucking love that. Also this game does not disappoint in terms of cosmic horror final bosses. Until listening to it on the app I didn't appreciate the insane 'Two Planets Approach the Roche Limit'. What a finale!",
+        "One thing I love especially about this soundtrack is the chord sequences. So many of the tracks have this super special modern kirby chord sequence in their B or C sections, like in the Wondaria tracks or the Abandoned Beach theme. There are also lots of circles of fifths which are always to die for. Some of the crazy boss themes are giving modern fire emblem in their busy, jazzy vibes, and I love it. Shoutouts to kirby soundtracks, they are so special and cool.",
+        "The star-crossed world stuff ...."
+      ],
+      "platform": "Switch",
+      "topTracks": [
+        "Through the Tunnel",
+        "A Trip to Alivel Mall",
+        "Abandoned Beach",
+        "Fast-Flowing Waterworks",
+        "Welcome Back, Kirby",
+        "Welcome to Wondaria",
+        "The Wondaria Dream Parade",
+        "Northeast Frost Street",
+        "The Battle of Blizzard Bridge",
+        "Roar of Dedede",
+        "Burning, Churning Power Plant",
+        "Masked and Wild: D.D.D.",
+        "Two Planets Approach the Roche Limit",
+        "Faded Dream of a Psychomeddler",
+        "Scattered Souls across Isolated Isles",
+        "Morpho Knight",
+        "Secret Area: HAL Room 2",
+        "Decisive Battle: Ultimate Z",
+        "Two Planets Approach the Roche Limit (Chaos Elfilis)",
+        "Fallen-Star Beach",
+        "Washed Awa at the Cement Summit",
+        "Crossing Wondaria",
+        "TWINKLING SKATING RINK",
+        "Moonlight Canyon Labyrinth"
+      ],
+      "id": "c03cb17d-de2b-458f-85ab-38293a86615a",
+      "newsletter": false,
+      "timestamp": "03-12-2026"
+    },
+    {
       "filename": "tomodachi-life-living.jpg",
       "name": "Tomodachi Life: Living the Dream",
       "description": [
@@ -2505,40 +2577,6 @@
       "id": "536047af-d0f0-49c2-a1a6-6d3427d2c804",
       "newsletter": true,
       "timestamp": "01-04-2025"
-    },
-    {
-      "filename": "kirby-forgotten.avif",
-      "name": "Kirby and the Forgotten Land",
-      "description": [
-        "When they first released this soundtrack it only had 23 tracks, but in August they updated it with the full tracks. I was butthurt about that for a while, but it's time to move on.",
-        "This is an excellent soundtrack! The composers pour so much love into Kirby soundtracks. Each level's music has some nod to some earlier songs, like 'Abandoned Beach' to Float Islands or 'Northeast Frost Street' to Rainbow Resort and as a diehard Kirby fan I fucking love that. Also this game does not disappoint in terms of cosmic horror final bosses. Until listening to it on the app I didn't appreciate the insane 'Two Planets Approach the Roche Limit'. What a finale!",
-        "One thing I love especially about this soundtrack is the chord sequences. So many of the tracks have this super special modern kirby chord sequence in their B or C sections, like in the Wondaria tracks or the Abandoned Beach theme. There are also lots of circles of fifths which are always to die for. Some of the crazy boss themes are giving modern fire emblem in their busy, jazzy vibes, and I love it. Shoutouts to kirby soundtracks, they are so special and cool."
-      ],
-      "platform": "Switch",
-      "topTracks": [
-        "Through the Tunnel",
-        "A Trip to Alivel Mall",
-        "Abandoned Beach",
-        "Fast-Flowing Waterworks",
-        "Welcome Back, Kirby",
-        "Welcome to Wondaria",
-        "The Wondaria Dream Parade",
-        "Northeast Frost Street",
-        "The Battle of Blizzard Bridge",
-        "Roar of Dedede",
-        "Burning, Churning Power Plant",
-        "Masked and Wild: D.D.D.",
-        "Two Planets Approach the Roche Limit",
-        "Faded Dream of a Psychomeddler",
-        "Scattered Souls across Isolated Isles",
-        "Morpho Knight",
-        "Secret Area: HAL Room 2",
-        "Decisive Battle: Ultimate Z",
-        "Two Planets Approach the Roche Limit (Chaos Elfilis)"
-      ],
-      "id": "c03cb17d-de2b-458f-85ab-38293a86615a",
-      "newsletter": true,
-      "timestamp": "31-03-2025"
     },
     {
       "filename": "tetris.jpg",
