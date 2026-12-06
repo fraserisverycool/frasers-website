@@ -1,6 +1,25 @@
 {
   "games": [
     {
+      "name": "R4: Ridge Racer Type 4",
+      "vibes": "10",
+      "gameplay": "7",
+      "review": [
+        "Having loved and appreciated the soundtrack for years, after getting my new little retro gaming handheld, I decided it was time to finally play this banger. This soundtrack is that classic Jungle/DNB vibe from the PS1 and I am simply so grateful that is exists. Playing the game I completely sunk into that vibe and felt like I was the coolest racing driver ever. I love the opening cutscene even if it's just random and gratuitous. The writing is really bad but I enjoyed it anyway!",
+        "And I surprised myself by actually getting kinda into the driving. It hit me as I was playing that I've never actually played a 'proper' racing game involving cars. Don't get me wrong, I'm a menace at Mario Kart, but have I been missing out? I was drifting round corners like nobodies business and I would audibly make satisfied noises when I nail a curve. In the final track of the Grand Prix it was all about high speed and I had to learn how to take the right lines. I kinda loved it."
+      ],
+      "image": "ridge-racer-type-4.png",
+      "platform": "Playstation 1",
+      "year": "2026",
+      "release": "1998",
+      "score": 15,
+      "completed": true,
+      "completable": true,
+      "id": "5ea9826d-8f61-43e2-a8f5-4d11db73b772",
+      "newsletter": false,
+      "timestamp": "06-12-2026"
+    },
+    {
       "name": "Space Funeral",
       "vibes": "6",
       "gameplay": "3",

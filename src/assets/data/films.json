@@ -1,6 +1,17 @@
 {
   "films": [
     {
+      "filename": "swiss-army-man.avif",
+      "title": "Swiss Army Man",
+      "description": "What on earth were they thinking for this film. There are so many other ways to tell a story about this than using a horrible corpse. Insane that Daniel Radcliffe is the corpse.",
+      "spoiler": "I was thinking that this was his life flashing before his eyes but then it just gets real and I don't understand. I simply don't understand what it's about. I think it would have been better if they just didn't re-enter society at the end of the film.",
+      "year": "2026",
+      "release": "2016",
+      "id": "27aacdc1-e2fc-4ae0-94e9-f05c08598cb1",
+      "newsletter": false,
+      "timestamp": "06-12-2026"
+    },
+    {
       "filename": "twilight-breaking-dawn-1.avif",
       "title": "Twilight: Breaking Dawn - Part 1",
       "description": "Film 4 out of 5 of our journey into the world of Twilight and it's really feeling like work at this point. The films are so over the top and so long and so insipid! The hilarity is fading and being replaced with hanging heads and rolling eyes.",
