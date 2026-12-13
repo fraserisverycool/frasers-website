@@ -1,6 +1,27 @@
 {
   "soundtracks": [
     {
+      "filename": "pokemon-legends-za.jpg",
+      "name": "Pokémon Legends: ZA",
+      "description": [
+        "I groaned when this popped up in the app, but my friend Oscar calmed me down and said don't worry, this soundtrack is actually full of bangers and he's right! It turns out a youtuber I used to follow, insaneintherain, is all over this soundtrack and you can hear it. It's really giving jazz fusion. Listening to it was a bit funny because these Gen 6 tracks I really associate with the Kalos stage from smash but here they are here in a new, exciting form. Doesn't make me want to play the game though.",
+        "They also added the DLC tracks, and only the house banger Korrina music is worth it, if you ask me."
+      ],
+      "platform": "Switch",
+      "topTracks": [
+        "Lumiose City",
+        "Battle! Trainer",
+        "Wild Zone",
+        "Lumiose City (Night)",
+        "Lysandre Labs",
+        "Battle! (Team Flare Nouveau)",
+        "Successor (Korrina)"
+      ],
+      "id": "951699fc-363b-4507-b4de-90761f23f485",
+      "newsletter": true,
+      "timestamp": "01-11-2026"
+    },
+    {
       "filename": "pokemon-pokopia.png",
       "name": "Pokémon Pokopia",
       "description": [
@@ -29,7 +50,7 @@
         "To New Beginnings"
       ],
       "id": "fed9d983-5b67-4db3-871f-f35aee1063c0",
-      "newsletter": false,
+      "newsletter": true,
       "timestamp": "03-12-2026"
     },
     {
@@ -39,7 +60,7 @@
         "When they first released this soundtrack it only had 23 tracks, but in August 2025 they updated it with the full tracks. Then in the year of our lord 2026 they actually did the DLC as well. Well, coming back to this soundtrack again and again isn't a bad thing because it slaps.",
         "This is an excellent soundtrack! The composers pour so much love into Kirby soundtracks. Each level's music has some nod to some earlier songs, like 'Abandoned Beach' to Float Islands or 'Northeast Frost Street' to Rainbow Resort and as a diehard Kirby fan I fucking love that. Also this game does not disappoint in terms of cosmic horror final bosses. Until listening to it on the app I didn't appreciate the insane 'Two Planets Approach the Roche Limit'. What a finale!",
         "One thing I love especially about this soundtrack is the chord sequences. So many of the tracks have this super special modern kirby chord sequence in their B or C sections, like in the Wondaria tracks or the Abandoned Beach theme. There are also lots of circles of fifths which are always to die for. Some of the crazy boss themes are giving modern fire emblem in their busy, jazzy vibes, and I love it. Shoutouts to kirby soundtracks, they are so special and cool.",
-        "The star-crossed world stuff ...."
+        "The star-crossed world stuff does remixes of the existing levels, some of them great, others not so much. All in all though, it's the same high quality that we've all come to expect from modern Kirby soundtracks."
       ],
       "platform": "Switch",
       "topTracks": [
@@ -69,7 +90,7 @@
         "Moonlight Canyon Labyrinth"
       ],
       "id": "c03cb17d-de2b-458f-85ab-38293a86615a",
-      "newsletter": false,
+      "newsletter": true,
       "timestamp": "03-12-2026"
     },
     {
@@ -77,7 +98,7 @@
       "name": "Tomodachi Life: Living the Dream",
       "description": [
         "If there's one thing that Nintendo love putting on this app, it's every single Mii-themed game. So you just know that the entire Tomodachi Life series is represented here.",
-        "The musical direction of this series has always been a WarioWare-style batshit crazy random mix of things, and this is no different, although it's grown up a bit. Gone at the afterthought tracks, like Tomodachi Life's incredible market music, and instead everything is fully fleshed out random shit instead. Just listen to the music for the restaurant 'Tomoria' and you'll see what I mean."
+        "The musical direction of this series has always been a WarioWare-style batshit crazy random mix of things, and this is no different, although it's grown up a bit. Gone are the afterthought tracks, like Tomodachi Life's incredible market music, and instead everything is fully fleshed out random shit instead. Just listen to the music for the restaurant 'Tomoria' and you'll see what I mean."
       ],
       "platform": "Switch",
       "topTracks": [
@@ -92,7 +113,7 @@
         "Vacation: World Caves Tour"
       ],
       "id": "e9b869dc-b86d-4c90-8a9c-04440657ae91",
-      "newsletter": false,
+      "newsletter": true,
       "timestamp": "29-11-2026"
     },
     {
@@ -164,25 +185,6 @@
       "id": "aaa8807f-4a35-4922-ad3e-fbc43d9ab93b",
       "newsletter": true,
       "timestamp": "10-11-2026"
-    },
-    {
-      "filename": "pokemon-legends-za.jpg",
-      "name": "Pokémon Legends: ZA",
-      "description": [
-        "I groaned when this popped up in the app, but my friend Oscar calmed me down and said don't worry, this soundtrack is actually full of bangers and he's right! It turns out a youtuber I used to follow, insaneintherain, is all over this soundtrack and you can hear it. It's really giving jazz fusion. Listening to it was a bit funny because these Gen 6 tracks I really associate with the Kalos stage from smash but here they are here in a new, exciting form. Doesn't make me want to play the game though."
-      ],
-      "platform": "Switch",
-      "topTracks": [
-        "Lumiose City",
-        "Battle! Trainer",
-        "Wild Zone",
-        "Lumiose City (Night)",
-        "Lysandre Labs",
-        "Battle! (Team Flare Nouveau)"
-      ],
-      "id": "951699fc-363b-4507-b4de-90761f23f485",
-      "newsletter": true,
-      "timestamp": "01-11-2026"
     },
     {
       "filename": "arms.jpg",

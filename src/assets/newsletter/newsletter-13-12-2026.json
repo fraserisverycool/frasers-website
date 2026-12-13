@@ -1,0 +1,182 @@
+{
+    "timestamp": "13-12-2026",
+    "title": "Learning how to discover music",
+    "description": [
+        "This month I've been playing a hell of a lot of Fire Emblem: Fortune's Weave, which I feel obliged to do because I am a \"Fire Emblem Fan\". However, it's a mammoth-sized game and I'm not ready to do my write up yet (it's gonna be a long one). So I found a list of free PC games and enjoyed sampling some other, smaller, bite-sized games (as well as two, short 10/10 games) and now I feel refreshed and ready to tackle part 3 of Fire Emblem. More on that soon.",
+        "For this newsletter I wanted to give you guys an update on my journey to de-techify my life. I don't want algorithms dictating what art I should consume, because even though the Spotify algorithm has treated me very well over the last 10 years, it's time to take matters into my own hands. Generative AI and capitalism seeping into the machine learning models has meant that I can no longer trust the algorithm to serve me music I want to hear. On top of that, Spotify, to which I have been a member since 2008 has let us all down by enshittifying their service, abusing their monopoly power and funding horrible military AI tech.",
+        "So, last year I left spotify and used my already existing Youtube Premium subscription to do my streaming on Youtube Music. As a spoiler I've already started thinking about my post-Youtube life but I'm honestly not sure what to do about music streaming. None of them pay artists appropriately, but it's just so good being able to listen to whatever music you want. I'm not ready to give it up. So, for now, I've abandoned Spotify's vice-grip and clamped myself into Google's vice-grip instead. My CD collection is growing but we're not at the point where I can give up streaming just yet. We'll see.",
+        "One thing that has happened though, is that I've immediately seen how Youtube's algorithm is dogshit compared to Spotify's. I was using Spotify radio and discover weekly to learn about so much new music. It was amazing, honestly. And now, I've straight up discovering less music. My end of year playlist 2025 was half the size of 2024's! On Youtube Music I've just been listening to more of my saved library instead of new music and that is a problem. But I have at least made one major and significant change to my life which I'm really happy about: I'm now discovering new music in much more meaningful ways!",
+        "First, I subscribed to NTS Radio, a sick online radio which is super popular and music focused. Live DJs go on there and play the coolest shit. During the day you have some lady in London chatting with people in the discord and playing bangers and I've honestly learned about so many gorgeous tracks from just listening to that. Huge community vibes, I love it and highly recommend. NTS is just so cool.",
+        "Second, I've populated my RSS feed with dispatches from music outlets. Special thanks to Leo for recommending the Quietus for experimental music, and I also appreciate the Needle Drop (whose website is written by a team of writers, not that horrible youtube guy with the bad attitude). These outlets are always posting positive reviews of great music for you to listen to, as well as the latest music news. At the end of the year now we're getting top 50 lists for the year and they are a great source of new music. Genuinely, highly recommend.",
+        "Now I've been doing this for about half a year, I've discovered so much great new music and it feels even better than before, relying on the Spotify algorithm. Even if I may never get rid of streaming from my life, at least this is a step in the right direction. Anyway, thanks for reading and merry christmas!"
+    ],
+    "entries": [
+        {
+            "title": "Monomoon",
+            "description": [
+                "Well guys I found another amazing puzzle game! For those of your who opened the door in the mountain of Tunic and still feel that itch, we finally have a game which scratches that itch. It's a so-called 'Metroidbrainia', in which you progress in the game by learning new nuggets of knowledge, originally popularised by Outer Wilds. And guys it's so good! Maybe you could argue that this game is a bit derivative of Tunic specifically because it shares many mechanics with it, but I would argue that this is just a new, blossoming puzzle genre, and this game innovatively takes that genre in a new direction: the 2D platformer. This game also has no combat, which is honestly nice, because that was for me kinda hard and frustrating in Tunic.",
+                "There's also a subversive control system, where you use your computer's mouse to control the moon in the sky, while you use the arrow keys to control the little bird character. You can activate lots of things by moving the moon there and clicking the moon in, activating its special moon magic, and meanwhile your character can just move around and do a little jump. With these mechanics alone, they come up with so many clever little puzzles and mechanics. It's honestly amazing. I want them to put this on the switch so I can recommend it to friends but apart from mouse mode I'm not sure how they'd do that, because it really is made for mouse and keyboard.",
+                "If you also play this game and make it to the very very end, message me because I want to enthuse together about some of the mind-blowing revelations in the game. So many great moments."
+            ],
+            "image": "games/monomoon.webp",
+            "metadata": "Vibes: 10, Gameplay: 10, Platform: PC, Release: 2026",
+            "type": "GAME"
+        },
+        {
+            "title": "R4: Ridge Racer Type 4",
+            "description": [
+                "Having loved and appreciated the soundtrack for years, after getting my new little retro gaming handheld, I decided it was time to finally play this banger. This soundtrack is that classic Jungle/DNB vibe from the PS1 and I am simply so grateful that is exists. Playing the game I completely sunk into that vibe and felt like I was the coolest racing driver ever. I love the opening cutscene even if it's just random and gratuitous. The writing is really bad but I enjoyed it anyway!",
+                "And I surprised myself by actually getting kinda into the driving. It hit me as I was playing that I've never actually played a 'proper' racing game involving cars. Don't get me wrong, I'm a menace at Mario Kart, but have I been missing out? I was drifting round corners like nobodies business and I would audibly make satisfied noises when I nail a curve. In the final track of the Grand Prix it was all about high speed and I had to learn how to take the right lines. I kinda loved it."
+            ],
+            "image": "games/ridge-racer-type-4.png",
+            "metadata": "Vibes: 10, Gameplay: 7, Platform: Playstation 1, Release: 1998",
+            "type": "GAME"
+        },
+        {
+            "title": "Space Funeral",
+            "description": [
+                "A free online game: https://thecatamites.itch.io/space-funeral",
+                "A tiny JRPG which is giving 'Lisa the Painful' in terms of vibes, and so obviously based on Earthbound. Ultimately it was a pretty unpleasant experience."
+            ],
+            "image": "games/space-funeral.jpg",
+            "metadata": "Vibes: 6, Gameplay: 3, Platform: PC, Release: 2010",
+            "type": "GAME"
+        },
+        {
+            "title": "Samorost",
+            "description": [
+                "A free online game: https://amanitadesign.itch.io/samorost-1",
+                "Whimsical point and click adventure. Great if you wanna take drugs."
+            ],
+            "image": "games/samorost.jpg",
+            "metadata": "Vibes: 7, Gameplay: 2, Platform: PC, Release: 2003",
+            "type": "GAME"
+        },
+        {
+            "title": "Alien Caseno",
+            "description": [
+                "A free online game: https://fisho.itch.io/alien",
+                "Super chill little museum experience for aliens. This game is made special by the song choices."
+            ],
+            "image": "games/alien-caseno.png",
+            "metadata": "Vibes: 8, Gameplay: 1, Platform: PC, Release: 2017",
+            "type": "GAME"
+        },
+        {
+            "title": "Murder Dog IV: Trial Of The Murder Dog",
+            "description": [
+                "A free online game: https://thecatamites.itch.io/murder-dog-iv-trial-of-the-murder-dog",
+                "A game about a legal trial against an unknowable entity known as the Murder Dog. You can defend him, but should you? Takes about 15 minutes, loved it."
+            ],
+            "image": "games/muder-dog.png",
+            "metadata": "Vibes: 8, Gameplay: 3, Platform: PC, Release: 2011",
+            "type": "GAME"
+        },
+        {
+            "title": "Bernband",
+            "description": [
+                "Learning about free online games I played this, available here: https://gamejolt.com/games/bernband/34864",
+                "It's a walking simulator where you check out a cool city. You can enjoy spending 15 minutes there for sure. I smoked weed before this and don't regret it."
+            ],
+            "image": "games/bernband.webp",
+            "metadata": "Vibes: 8, Gameplay: 1, Platform: PC, Release: 2014",
+            "type": "GAME"
+        },
+        {
+            "title": "Battle Draw",
+            "description": [
+                "A fun little browser game available here: https://neal.fun/battle-draw/",
+                "You can create little armies of animals and pit them against each other. It's great for like 15 minutes!"
+            ],
+            "image": "games/battle-draw.PNG",
+            "metadata": "Vibes: 5, Gameplay: 5, Platform: PC, Release: 2026",
+            "type": "GAME"
+        },
+        {
+            "title": "You Can See Everything",
+            "description": [
+                "Absolutely incredible documentary. Hilarious and gripping. Yes it's 3 hours long, but please make time for it, you won't regret it!"
+            ],
+            "image": "films/you-can-see-everything.jpg",
+            "metadata": "Release: 2016, for the spoiler discussion please visit the films page!",
+            "type": "FILM"
+        },
+        {
+            "title": "Swiss Army Man",
+            "description": [
+                "What on earth were they thinking for this film. There are so many other ways to tell a story about this than using a horrible corpse. Insane that Daniel Radcliffe is the corpse."
+            ],
+            "image": "films/swiss-army-man.avif",
+            "metadata": "Release: 2016, for the spoiler discussion please visit the films page!",
+            "type": "FILM"
+        },
+        {
+            "title": "Twilight: Breaking Dawn - Part 1",
+            "description": [
+                "Film 4 out of 5 of our journey into the world of Twilight and it's really feeling like work at this point. The films are so over the top and so long and so insipid! The hilarity is fading and being replaced with hanging heads and rolling eyes."
+            ],
+            "image": "films/twilight-breaking-dawn-1.avif",
+            "metadata": "Release: 2011, for the spoiler discussion please visit the films page!",
+            "type": "FILM"
+        },
+        {
+            "title": "Playtime",
+            "description": [
+                "A super fun comedy from the 60s about a vision of the future consistent of uniform grey buildings, bullshit jobs and absurdity. I would recommend smoking weed for the film. It is maybe half an hour too long though."
+            ],
+            "image": "films/playtime.png",
+            "metadata": "Release: 1967, for the spoiler discussion please visit the films page!",
+            "type": "FILM"
+        },
+        {
+            "title": "Pok\u00e9mon Pokopia",
+            "description": [
+                "This soundtrack was unexpected! It's giving Animal Crossing and Pikmin combined, although maybe not with quite as much special sauce as those. For a cozy game about menial tasks I guess it makes sense to have this stripped back minimal arrangements with an ambient, peaceful vibe. I think it teeters dangerously into AI generated background music territory, and after listening to the full 5 hours of different variations of all the tracks, I'm well and truly tired of it already. But I can totally see a generation of young gamers hearing this music over and over and it becoming to them what Animal Crossing Wild World's soundtrack is to me.",
+                "I really appreciate how the entire soundtrack is new, but constantly makes reference to the Pokemon Red & Blue soundtrack in subtle ways. You'll find yourself whistling along as you play, for sure. It's familiar and nostalgic.",
+                "Also, this soundtrack is prolific, like there are very different versions of each track for four different evolutions of each area, plus day, night and clear, rainy versions. And the variations are significantly different from one another! Special shoutouts to the hidden bossa nova gem in Bleak Beach Night 3."
+            ],
+            "image": "music/nintendo/pokemon-pokopia.png",
+            "metadata": "Platform: Switch 2, for a list of favourite tracks, please visit the nintendo soundtracks page!",
+            "type": "SOUNDTRACK"
+        },
+        {
+            "title": "Kirby and the Forgotten Land",
+            "description": [
+                "When they first released this soundtrack it only had 23 tracks, but in August 2025 they updated it with the full tracks. Then in the year of our lord 2026 they actually did the DLC as well. Well, coming back to this soundtrack again and again isn't a bad thing because it slaps.",
+                "This is an excellent soundtrack! The composers pour so much love into Kirby soundtracks. Each level's music has some nod to some earlier songs, like 'Abandoned Beach' to Float Islands or 'Northeast Frost Street' to Rainbow Resort and as a diehard Kirby fan I fucking love that. Also this game does not disappoint in terms of cosmic horror final bosses. Until listening to it on the app I didn't appreciate the insane 'Two Planets Approach the Roche Limit'. What a finale!",
+                "One thing I love especially about this soundtrack is the chord sequences. So many of the tracks have this super special modern kirby chord sequence in their B or C sections, like in the Wondaria tracks or the Abandoned Beach theme. There are also lots of circles of fifths which are always to die for. Some of the crazy boss themes are giving modern fire emblem in their busy, jazzy vibes, and I love it. Shoutouts to kirby soundtracks, they are so special and cool.",
+                "The star-crossed world stuff ...."
+            ],
+            "image": "music/nintendo/kirby-forgotten.avif",
+            "metadata": "Platform: Switch, for a list of favourite tracks, please visit the nintendo soundtracks page!",
+            "type": "SOUNDTRACK"
+        },
+        {
+            "title": "Tomodachi Life: Living the Dream",
+            "description": [
+                "If there's one thing that Nintendo love putting on this app, it's every single Mii-themed game. So you just know that the entire Tomodachi Life series is represented here.",
+                "The musical direction of this series has always been a WarioWare-style batshit crazy random mix of things, and this is no different, although it's grown up a bit. Gone at the afterthought tracks, like Tomodachi Life's incredible market music, and instead everything is fully fleshed out random shit instead. Just listen to the music for the restaurant 'Tomoria' and you'll see what I mean."
+            ],
+            "image": "music/nintendo/tomodachi-life-living.jpg",
+            "metadata": "Platform: Switch, for a list of favourite tracks, please visit the nintendo soundtracks page!",
+            "type": "SOUNDTRACK"
+        },
+        {
+            "title": "Fresh beginnings",
+            "description": null,
+            "image": "gallery/move.jpeg",
+            "metadata": "For anecdotes about the pictures, please visit the gallery page!",
+            "type": "GALLERY"
+        },
+        {
+            "title": null,
+            "description": [
+                "Gave this to Leo because he said this funny thing and I wanted to immortalise it."
+            ],
+            "image": "misc/stitch/youre.jpeg",
+            "metadata": null,
+            "type": "STITCH"
+        }
+    ],
+    "id": "ef8b7a59-4c21-43ae-b4f7-9216baa407d0"
+}

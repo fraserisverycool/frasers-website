@@ -1,6 +1,26 @@
 {
   "games": [
     {
+      "name": "Monomoon",
+      "vibes": "10",
+      "gameplay": "10",
+      "review": [
+        "Well guys I found another amazing puzzle game! For those of you who opened the door in the mountain of Tunic and still feel that longing for more, we finally have a game which scratches that itch. It's a so-called 'Metroidbrainia', in which you progress in the game by learning new nuggets of knowledge, originally popularised by Outer Wilds. And guys it's so good! Maybe you could argue that this game is a bit derivative of Tunic specifically because it shares many mechanics with it, but I would argue that this is just a new, blossoming puzzle genre, and this game innovatively takes that genre in a new direction: the 2D platformer. This game also has no combat, which is honestly nice, because that was for me kinda hard and frustrating in Tunic.",
+        "There's also a subversive control system, where you use your computer's mouse to control the moon in the sky, while you use the arrow keys to control the little bird character. You can activate lots of things by moving the moon there and clicking the moon in, activating its special moon magic, and meanwhile your character can just move around and do a little jump. With these mechanics alone, they come up with so many clever little puzzles and mechanics. It's honestly amazing. I want them to put this on the switch so I can recommend it to friends but apart from mouse mode I'm not sure how they'd do that, because it really is made for mouse and keyboard.",
+        "If you also play this game and make it to the very very end, message me because I want to enthuse together about some of the mind-blowing revelations in the game. So many great moments."
+      ],
+      "image": "monomoon.webp",
+      "platform": "PC",
+      "year": "2026",
+      "release": "2026",
+      "score": 15,
+      "completed": true,
+      "completable": true,
+      "id": "93c6bd18-d795-4064-bf98-79298c1f185e",
+      "newsletter": true,
+      "timestamp": "13-12-2026"
+    },
+    {
       "name": "R4: Ridge Racer Type 4",
       "vibes": "10",
       "gameplay": "7",
@@ -16,7 +36,7 @@
       "completed": true,
       "completable": true,
       "id": "5ea9826d-8f61-43e2-a8f5-4d11db73b772",
-      "newsletter": false,
+      "newsletter": true,
       "timestamp": "06-12-2026"
     },
     {
@@ -35,7 +55,7 @@
       "completed": true,
       "completable": true,
       "id": "6ad0d01e-28fc-4420-8d62-8d75477551a1",
-      "newsletter": false,
+      "newsletter": true,
       "timestamp": "30-11-2026"
     },
     {
@@ -54,7 +74,7 @@
       "completed": true,
       "completable": true,
       "id": "de7a66ed-31bc-4a1f-9847-523b36e78b1d",
-      "newsletter": false,
+      "newsletter": true,
       "timestamp": "30-11-2026"
     },
     {
@@ -73,7 +93,7 @@
       "completed": false,
       "completable": false,
       "id": "6e4f14dc-d2e8-4a98-abe2-aba464bc0019",
-      "newsletter": false,
+      "newsletter": true,
       "timestamp": "30-11-2026"
     },
     {
@@ -92,7 +112,7 @@
       "completed": true,
       "completable": true,
       "id": "19a31be9-e6fb-454a-a0e5-94e26b6f98a2",
-      "newsletter": false,
+      "newsletter": true,
       "timestamp": "30-11-2026"
     },
     {
@@ -111,7 +131,7 @@
       "completed": false,
       "completable": false,
       "id": "09a9d26a-cdfa-4160-9c61-4c7c73d1a9a8",
-      "newsletter": false,
+      "newsletter": true,
       "timestamp": "30-11-2026"
     },
     {
@@ -130,7 +150,7 @@
       "completed": false,
       "completable": false,
       "id": "1e620b40-b047-43a5-a90b-eddb81e8cc75",
-      "newsletter": false,
+      "newsletter": true,
       "timestamp": "30-11-2026"
     },
     {

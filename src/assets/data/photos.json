@@ -1,6 +1,15 @@
 {
   "pictures": [
     {
+      "filename": "move2.jpeg",
+      "title": "Fresh beginnings",
+      "month": "December 2026",
+      "question": "Which Swedish furniture store sponsors Leo's home?",
+      "id": "6f481814-2fe6-45cb-bd1c-7650f04f0379",
+      "newsletter": true,
+      "timestamp": "13-12-2026"
+    },
+    {
       "filename": "pickle2.jpeg",
       "title": "Pickle Party",
       "month": "October 2026",

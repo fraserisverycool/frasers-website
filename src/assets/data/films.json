@@ -1,6 +1,17 @@
 {
   "films": [
     {
+      "filename": "you-can-see-everything.jpg",
+      "title": "You Can See Everything",
+      "description": "Absolutely incredible documentary. Hilarious and gripping. Yes it's 3 hours long, but please make time for it, you won't regret it!",
+      "spoiler": "SO MANY GOOD MOMENTS! The controlling behaviour with the eggs, and then Amanda watching that clip later on, so good. Amanda in general, so good. She was all of us. The main guy, hoping to make a film which shows him and them in a good light and inviting the cameras to watch him work out and shower and show off his dick, wow! And then Liz just straight up admitting that she's just fucking in love with this controlling bastard and that's just how it is. She is so down with being with the worst human ever. Also why on earth is this guy not in jail. Also, CHILLING the way he just knows people in silicon valley and will simply enact revenge on people. That scene where he outs himself as maga and Amanda is just there seething. Wow.",
+      "year": "2026",
+      "release": "2016",
+      "id": "26a85b43-e55f-446f-9921-8b353e12864c",
+      "newsletter": true,
+      "timestamp": "13-12-2026"
+    },
+    {
       "filename": "swiss-army-man.avif",
       "title": "Swiss Army Man",
       "description": "What on earth were they thinking for this film. There are so many other ways to tell a story about this than using a horrible corpse. Insane that Daniel Radcliffe is the corpse.",
@@ -8,7 +19,7 @@
       "year": "2026",
       "release": "2016",
       "id": "27aacdc1-e2fc-4ae0-94e9-f05c08598cb1",
-      "newsletter": false,
+      "newsletter": true,
       "timestamp": "06-12-2026"
     },
     {
@@ -19,7 +30,7 @@
       "year": "2026",
       "release": "2011",
       "id": "38a118d4-93b0-4b5a-9d63-0a8eeadcfb03",
-      "newsletter": false,
+      "newsletter": true,
       "timestamp": "29-11-2026"
     },
     {
@@ -30,7 +41,7 @@
       "year": "2026",
       "release": "1967",
       "id": "b4aaffee-10df-4722-a475-d471d92d4bd2",
-      "newsletter": false,
+      "newsletter": true,
       "timestamp": "29-11-2026"
     },
     {
