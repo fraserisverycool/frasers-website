@@ -1,6 +1,44 @@
 {
   "games": [
     {
+      "name": "Frog Fractions",
+      "vibes": "2",
+      "gameplay": "1",
+      "review": [
+        "A free PC game available for download here: https://twinbeard.itch.io/frog-fractions-game-of-the-decade-edition",
+        "This was sold to me as a game with a surprise twist and yes but goddamn. Frustrating and not worth it! It's a game about work."
+      ],
+      "image": "frog-fractions.png",
+      "platform": "PC",
+      "year": "2026",
+      "release": "2012",
+      "score": 15,
+      "completed": false,
+      "completable": true,
+      "id": "2e111bf3-983a-451d-8617-8637277ba080",
+      "newsletter": false,
+      "timestamp": "17-12-2026"
+    },
+    {
+      "name": "How Fish Is Made",
+      "vibes": "7",
+      "gameplay": "3",
+      "review": [
+        "A free PC game available for download here: https://kasuraga.itch.io/how-fish-is-made",
+        "This is a horror game where you play as a sardine. It's not clear what it's about but it sure is scary. I think it's trying to make the point that as a sardine, you will never have a choice, you will simply be eaten. It tries to make you not want to be eaten. I really am easily frightened so I don't think I'll play Mouthwashing, which this team also made (and is beloved and famous)."
+      ],
+      "image": "how-fish-is-made.png",
+      "platform": "PC",
+      "year": "2026",
+      "release": "2022",
+      "score": 15,
+      "completed": true,
+      "completable": true,
+      "id": "43c4f367-a46b-4a40-ab1e-f8c68489717e",
+      "newsletter": false,
+      "timestamp": "17-12-2026"
+    },
+    {
       "name": "Monomoon",
       "vibes": "10",
       "gameplay": "10",
@@ -21,7 +59,7 @@
       "timestamp": "13-12-2026"
     },
     {
-      "name": "R4: Ridge Racer Type 4",
+      "name",: "R4: Ridge Racer Type 4",
       "vibes": "10",
       "gameplay": "7",
       "review": [

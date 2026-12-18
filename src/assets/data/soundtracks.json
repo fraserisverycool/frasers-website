@@ -1,6 +1,34 @@
 {
   "soundtracks": [
     {
+      "filename": "marios-picross.avif",
+      "name": "Mario's Picross",
+      "description": [
+        "This one is honestly unlistenable but the tutorial music is alright."
+      ],
+      "platform": "Gameboy",
+      "topTracks": [
+        "Picross BGM (How to Play)"
+      ],
+      "id": "7d030039-0336-4866-a1db-b865bdae82dc",
+      "newsletter": false,
+      "timestamp": "18-12-2026"
+    },
+    {
+      "filename": "marios-super-picross.jpg",
+      "name": "Mario's Super Picross",
+      "description": [
+        "I'm definitely not convinced by this soundtrack but there is a cheeky hidden bossa nova track which I quite like 'Picross BGM 4 (Mario)'"
+      ],
+      "platform": "SNES",
+      "topTracks": [
+        "Picross BGM 4 (Mario)"
+      ],
+      "id": "8db096e8-0616-4072-8a0c-e17a083d68ad",
+      "newsletter": false,
+      "timestamp": "18-12-2026"
+    },
+    {
       "filename": "pokemon-legends-za.jpg",
       "name": "Pokémon Legends: ZA",
       "description": [
