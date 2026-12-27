@@ -1,6 +1,98 @@
 {
   "games": [
     {
+      "name": "Wave Race: Blue Storm",
+      "vibes": "5",
+      "gameplay": "6",
+      "review": [
+        "In terms of gameplay, this one is a one-up from the classic N64 version, it has better controls and impressive wave technology. However, the soundtrack and overall vibe doesn't compare."
+      ],
+      "image": "wave-race-blue-storm.jpg",
+      "platform": "Gamecube",
+      "year": "2026",
+      "release": "2001",
+      "score": 15,
+      "completed": false,
+      "completable": true,
+      "id": "40e1219f-a171-436a-80a4-a5e9aa9b1023",
+      "newsletter": false,
+      "timestamp": "27-12-2026"
+    },
+    {
+      "name": "Wave Race 64",
+      "vibes": "8",
+      "gameplay": "5",
+      "review": [
+        "Wow, this game is a huge vibe. I love the soundtrack, it makes me feel like I'm on the beach and I deserve to be there. The racing is kinda wild because the turning is so sharp, and on the ocean levels there is genuine wave technology which is a lot of fun to navigate. I enjoyed it!"
+      ],
+      "image": "wave-race-64.jpg",
+      "platform": "Nintendo 64",
+      "year": "2026",
+      "release": "2000",
+      "score": 15,
+      "completed": false,
+      "completable": true,
+      "id": "21076f02-fbd0-4b74-844d-4bc835ac9be9",
+      "newsletter": false,
+      "timestamp": "27-12-2026"
+    },
+    {
+      "name": "Excitebike 64",
+      "vibes": "3",
+      "gameplay": "3",
+      "review": [
+        "Oscar Andrew and I were testing all the racing games on the Nintendo Switch Online and found ourselves playing this. It was very chaotic and unpredictable in terms of colliding with other players. I wouldn't be excited to play it any more than the 3 or 4 rounds that we did."
+      ],
+      "image": "excitebike-64.jpg",
+      "platform": "Nintendo 64",
+      "year": "2026",
+      "release": "2000",
+      "score": 15,
+      "completed": false,
+      "completable": true,
+      "id": "2a0643f1-a5e0-4fe9-b62a-e5f4b24048a8",
+      "newsletter": false,
+      "timestamp": "27-12-2026"
+    },
+    {
+      "name": "Beat Saber",
+      "vibes": "3",
+      "gameplay": "6",
+      "review": [
+        "A virtual reality game that I played on Kieran's headset at Christmas. I liked it because I love rhythm games. It's a great use of VR. Have to say it was a bit weird to do it with people watching, I can imagine getting into the zone for hours when I'm on my own. That being said, the battery life of the headset was like 1 hour.",
+        "Also, the default music that came with the game was trash."
+      ],
+      "image": "beat-saber.jpg",
+      "platform": "PC",
+      "year": "2026",
+      "release": "2019",
+      "score": 15,
+      "completed": false,
+      "completable": false,
+      "id": "901c7152-111e-406b-8b7a-c26572d460b5",
+      "newsletter": false,
+      "timestamp": "27-12-2026"
+    },
+    {
+      "name": "Make Groups",
+      "vibes": "1",
+      "gameplay": "2",
+      "review": [
+        "A silly little browser game available here: https://thomaswc.com/make_groups.html",
+        "A nerdy guy has a website and this is a little game he made for it. You just have to combine all these random things into categories. At first it's very overwhelming, but after a few connections you start to get it. By the end it's a real slog but I have to say it tickled a weird part of my brain."
+      ],
+      "image": "make-groups.png",
+      "platform": "PC",
+      "year": "2026",
+      "release": "?",
+      "score": 15,
+      "completed": true,
+      "completable": true,
+      "id": "84d004bf-f569-4771-9bc5-f8cb2cb518a4",
+      "newsletter": false,
+      "timestamp": "27-12-2026"
+    },
+    {
       "name": "Frog Fractions",
       "vibes": "2",
       "gameplay": "1",
@@ -59,7 +151,7 @@
       "timestamp": "13-12-2026"
     },
     {
-      "name",: "R4: Ridge Racer Type 4",
+      "name": "R4: Ridge Racer Type 4",
       "vibes": "10",
       "gameplay": "7",
       "review": [
