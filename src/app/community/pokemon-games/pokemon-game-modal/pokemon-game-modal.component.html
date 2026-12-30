@@ -1,19 +1,62 @@
 @if (selectedPokemonGame(); as selectedPokemonGame) {
-  <div class="modal">
-    <div class="modal-content" appClickedOutside (clickedOutside)="close.emit()">
-      <app-close-button (click)="close.emit()"/>
-      <h2>{{ selectedPokemonGame.name }}</h2>
-      <p>{{ selectedPokemonGame.description }}</p>
-      <img [ngSrc]="'/community/pokemon-games/' + selectedPokemonGame.img1 | imageUrl" [alt]="selectedPokemonGame.name" class="modal-image" width="600" height="600">
-      @if (selectedPokemonGame.img2) {
-      <img [ngSrc]="'/community/pokemon-games/' + selectedPokemonGame.img2 | imageUrl" [alt]="selectedPokemonGame.name" class="modal-image" width="600" height="600">
-      }
-      @if (selectedPokemonGame.img3) {
-      <img [ngSrc]="'/community/pokemon-games/' + selectedPokemonGame.img3 | imageUrl" [alt]="selectedPokemonGame.name" class="modal-image" width="600" height="600">
-      }
-      <p>{{ selectedPokemonGame.fraserdescription }}</p>
-      <div [ngStyle]="{'padding-bottom': '30px'}"></div>
-      <app-rating-bar [rating]="{id: selectedPokemonGame.id, ratings: selectedPokemonGame.rating}" />
+  <div class="modal" role="dialog" aria-modal="true" [attr.aria-label]="selectedPokemonGame.name">
+    <div class="modal-content" [style.borderColor]="modalBorderColor()" appClickedOutside (clickedOutside)="close.emit()">
+      <div class="modal-header">
+        <h2>{{ selectedPokemonGame.name }}</h2>
+        <app-close-button (click)="close.emit()" />
+      </div>
+
+      <div class="modal-gallery" [class]="'gallery-count-' + getGameImages(selectedPokemonGame).length">
+        @for (img of getGameImages(selectedPokemonGame); track img; let i = $index) {
+          <div class="modal-gallery-item">
+            <img [src]="'/community/pokemon-games/' + img | imageUrl"
+                 [alt]="selectedPokemonGame.name + ' - Box Art ' + (i + 1)"
+                 class="modal-cover-image"
+                 loading="lazy">
+          </div>
+        }
+      </div>
+
+      <div class="modal-body">
+        <section class="review-section play-section">
+          <h3>Why should you play it?</h3>
+          <p class="section-content">{{ selectedPokemonGame.description }}</p>
+        </section>
+
+        @if (selectedPokemonGame.description2) {
+          <section class="review-section keep-in-mind-section">
+            <h3>What to keep in mind</h3>
+            <p class="section-content">{{ selectedPokemonGame.description2 }}</p>
+          </section>
+        }
+
+        <section class="review-section combined-bottom-section">
+          @if (selectedPokemonGame.fraserdescription) {
+            <div class="fraser-section">
+              @if (!showFrasersTwoCents()) {
+                <button type="button"
+                        class="two-cents-btn"
+                        (click)="toggleTwoCents()"
+                        title="Fraser's Two Cents"
+                        aria-label="Fraser's Two Cents">
+                  <img [src]="'/community/pokemon-games/two-cents.png' | imageUrl"
+                       alt="Two Cents"
+                       class="two-cents-img">
+                </button>
+              } @else {
+                <div class="fraser-content-revealed">
+                  <h3>Fraser's Two Cents</h3>
+                  <p class="section-content">{{ selectedPokemonGame.fraserdescription }}</p>
+                </div>
+              }
+            </div>
+          }
+
+          <div class="rating-container" [class.with-space]="selectedPokemonGame.fraserdescription">
+            <app-rating-bar [rating]="{id: selectedPokemonGame.id, ratings: selectedPokemonGame.rating}" />
+          </div>
+        </section>
+      </div>
     </div>
   </div>
 }
