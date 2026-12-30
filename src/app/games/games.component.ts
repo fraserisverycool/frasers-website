@@ -20,7 +20,7 @@ export default class GamesComponent implements OnInit {
   readonly games = signal<Game[]>([]);
   private originalGames: Game[] = [];
   readonly title = signal("Games Fraser has played since 2020");
-  readonly filters = ["all", "2025", "2024", "2023", "2022", "2021", "2020", "older", "random", "name", "vibes", "gameplay", "release", "platform", "next"];
+  readonly filters = ["all", "2026", "2025", "2024", "2023", "2022", "2021", "2020", "older", "random", "name", "vibes", "gameplay", "release", "platform", "next"];
   readonly platformOrder: string[] = PLATFORM_ORDER;
   private readonly platformRank: Record<string, number> = PLATFORM_RANK;
 
@@ -91,6 +91,7 @@ export default class GamesComponent implements OnInit {
         this.isPlatformSelected.set(false);
         this.title.set("All games Fraser has ever played most recent first");
         break;
+      case '2026':
       case '2025':
       case '2024':
       case '2023':
