@@ -401,6 +401,16 @@
       "timestamp": "29-09-2026"
     },
     {
+      "artist": "Madonna",
+      "album": "Confessions on a Dance Floor",
+      "genre": "Pop",
+      "description": "Found in a charity shop in my home town.",
+      "image": "madonna-confessions.jpg",
+      "id": "9dca8d29-1059-4a65-be12-57f58a8a2f22",
+      "newsletter": false,
+      "timestamp": "30-12-2026"
+    },
+    {
       "artist": "Air",
       "album": "Moon Safari",
       "genre": "Rock & Electronic",
@@ -991,6 +1001,36 @@
       "timestamp": "14-04-2025"
     },
     {
+      "artist": "Villagers",
+      "album": "{Awayland}",
+      "genre": "Indie & Singer-Songwriter",
+      "description": "I enjoy this album and found it in a charity shop. Check it out in the <a href=\"https://worldpeace.services/music/albums\">albums</a> section.",
+      "image": "villagers-awayland.jpg",
+      "id": "d2344025-b5ad-47d1-889a-fbd649aaf1d1",
+      "newsletter": false,
+      "timestamp": "30-12-2026"
+    },
+    {
+      "artist": "Coldplay",
+      "album": "A Rush of Blood to the Head",
+      "genre": "Indie & Singer-Songwriter",
+      "description": "Album I loved as a child. Found in my parent's attic.",
+      "image": "coldplay-rush.jpg",
+      "id": "e13ede84-b02c-4623-b598-5cbc2ebfad97",
+      "newsletter": false,
+      "timestamp": "30-12-2026"
+    },
+    {
+      "artist": "Moddi",
+      "album": "Floriography",
+      "genre": "Indie & Singer-Songwriter",
+      "description": "Bought it from the man himself at a festival long ago.",
+      "image": "moddi-floriography.jpg",
+      "id": "8a887a1e-2097-49d5-8384-dcbfbd898985",
+      "newsletter": false,
+      "timestamp": "30-12-2026"
+    },
+    {
       "artist": "D'Angelo",
       "album": "Brown Sugar",
       "genre": "Jazz, Soul & Hip-Hop",
@@ -1369,6 +1409,16 @@
       "id": "d24b0a61-0c19-4e12-9d2f-a70cd88310cc",
       "newsletter": true,
       "timestamp": "20-09-2025"
+    },
+    {
+      "artist": "Norah Jones",
+      "album": "Come Away With Me",
+      "genre": "Vocal Jazz & Smooth",
+      "description": "Classic, found it in a charity shop.",
+      "image": "norah-come.jpg",
+      "id": "57700520-a615-40fc-a404-ba928dd67c01",
+      "newsletter": false,
+      "timestamp": "30-12-2026"
     },
     {
       "artist": "Garoad",

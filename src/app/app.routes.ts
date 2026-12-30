@@ -150,6 +150,11 @@ export const routes: Routes = [
     data: { title: 'Durstlöscher - Fraser\'s Website' }
   },
   {
+    path: 'community/pokemon-games',
+    loadComponent: () => import('./community/pokemon-games/pokemon-games.component'),
+    data: { title: 'Pokemon Games - Fraser\'s Website' }
+  },
+  {
     path: 'community/game-of-life',
     loadComponent: () => import('./community/game-of-life/game-of-life.component'),
     data: { title: 'Game of Life - Fraser\'s Website' }

@@ -1,0 +1,30 @@
+<div class="container">
+  <h1>Oscar's Pokemon Game Picker</h1>
+  <p>Oscar is here and he's here to contribute by imparting crucial advice about getting into Pokemon games. Everyone say 'Thanks Oscar!'</p>
+  <img [src]="'/community/pokemon-games/oscar.jpeg' | imageUrl" [alt]="'Oscar'" class="oscar">
+  <p>I unashamedly love Pokémon games. They are without doubt my favourite game series and I can probably find a reason to like most Pokémon games. Therefore, below is a guide to most English release mainline Pokémon games, which focus on two questions. Why should you play them? What should you be aware of? I hope to be able to convince you to play a game you haven’t played or haven’t played recently.
+    A couple of ground rules: These are my opinions and certainly aren’t comprehensive. I’ve just tried to highlight some key points for each game, and what I like about them. I have lumped multiple versions together for ease, but there are some key differences will point out. Also assume the soundtracks for all of these games are cracking, otherwise I could wax lyrically about them. There is a reason Fraser and I have been friends for a while. Importantly, I won’t generally comment on a games difficulty. These are games meant for all ages. If you are looking for a Pokemon game for difficulty, you are in the wrong place. If you are insistent on challenge, self impose it- there are countless guides on monotype/nuzlocke/Professor Oak challenges out there. I’m only going to cover what are considered ‘mainline’ games here. I might make a list for the side games if I’m tempted.
+    Lets do this.</p>
+  <ul>
+    @for (pokemonGame of pokemonGames(); track pokemonGame) {
+      <li class="pokemon-game-card" (click)="showDescription(pokemonGame)">
+        <div class="pokemon-game-image-container">
+          <img [ngSrc]="'/community/pokemon-games/' + pokemonGame.img1 | imageUrl" [alt]="pokemonGame.name" class="pokemon-game-image" width="300" height="300">
+          @if (pokemonGame.img2) {
+            <img [ngSrc]="'/community/pokemon-games/' + pokemonGame.img2 | imageUrl" [alt]="pokemonGame.name" class="pokemon-game-image" width="300" height="300">
+          }
+          @if (pokemonGame.img3) {
+            <img [ngSrc]="'/community/pokemon-games/' + pokemonGame.img3 | imageUrl" [alt]="pokemonGame.name" class="pokemon-game-image" width="300" height="300">
+          }
+        </div>
+        <div class="pokemon-game-info">
+          <h2 class="pokemon-game-name">{{ pokemonGame.name }}</h2>
+        </div>
+      </li>
+    }
+  </ul>
+</div>
+
+@if (selectedPokemonGame(); as selected) {
+  <app-pokemon-game-modal [selectedPokemonGame]="selected" (close)="closeDescription()" />
+}

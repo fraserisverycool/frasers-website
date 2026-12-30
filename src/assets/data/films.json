@@ -1,10 +1,43 @@
 {
   "films": [
     {
+      "filename": "if-i-had-legs.avif",
+      "title": "If I Had Legs, I'd Kick You",
+      "description": "Very stressful film about a woman living in hell. The film really has stayed with me though. One of those unpleasant watches that you have to admit is good. Do recommend.",
+      "spoiler": "I feel like they never showed the face of the child because she was viewed as a responsibility, a liability. The viewer is really forced to just deal with this woman and this woman only, from her point of view. It's tough. The part at the end when her 'competent' husband just deals with the flat, and then looks are her and says 'what have you done?'. Oh my GOD.",
+      "year": "2026",
+      "release": "2025",
+      "id": "49cda99c-7518-4d41-91e7-e45fcd80cb0d",
+      "newsletter": false,
+      "timestamp": "30-12-2026"
+    },
+    {
+      "filename": "avengers-doomsday.avif",
+      "title": "Avengers: Doomsday",
+      "description": "Was invited to the cinema with old friends so I went to see this having not watched a Marvel film in over a decade. It was total shit! It felt like scrolling Tiktok. There was just so much random shit and nothing made sense. It was so long and has way too many characters.",
+      "spoiler": "",
+      "year": "2026",
+      "release": "2026",
+      "id": "99fa56a5-cef6-4ef1-8e3f-01d7bd00ae8d",
+      "newsletter": false,
+      "timestamp": "30-12-2026"
+    },
+    {
+      "filename": "oceans-eleven.webp",
+      "title": "Ocean's Eleven",
+      "description": "Watched this with Dad at Christmas but I thought it was boring. It reminded me that I much prefer films that feature women.",
+      "spoiler": "",
+      "year": "2026",
+      "release": "2001",
+      "id": "58239ccf-7c39-44bf-9d73-a0dc0cd021d1",
+      "newsletter": false,
+      "timestamp": "30-12-2026"
+    },
+    {
       "filename": "you-can-see-everything.jpg",
       "title": "You Can See Everything",
       "description": "Absolutely incredible documentary. Hilarious and gripping. Yes it's 3 hours long, but please make time for it, you won't regret it!",
-      "spoiler": "SO MANY GOOD MOMENTS! The controlling behaviour with the eggs, and then Amanda watching that clip later on, so good. Amanda in general, so good. She was all of us. The main guy, hoping to make a film which shows him and them in a good light and inviting the cameras to watch him work out and shower and show off his dick, wow! And then Liz just straight up admitting that she's just fucking in love with this controlling bastard and that's just how it is. She is so down with being with the worst human ever. Also why on earth is this guy not in jail. Also, CHILLING the way he just knows people in silicon valley and will simply enact revenge on people. That scene where he outs himself as maga and Amanda is just there seething. Wow.",
+      "spoiler": "SO MANY GOOD MOMENTS! The controlling behaviour with the eggs, and then Amanda watching that clip later on, so good. Amanda in general, so good. She was all of us. The main guy, hoping to make a film which shows him and them in a good light and inviting the cameras to watch him work out and shower and show off his dick, wow! And then Liz just straight up admitting that she's just fucking in love with this controlling bastard and that's just how it is. She is so down with being with the worst human ever. Also why on earth is this guy not in jail. Also, CHILLING the way he just knows people in silicon valley and will simply enact revenge on people. That scene where he outs himself as maga and Amanda is just there seething. Wow. Jack pointed out that these people should not have any documentaries made about them, they should just be in jail and I kinda agree.",
       "year": "2026",
       "release": "2016",
       "id": "26a85b43-e55f-446f-9921-8b353e12864c",

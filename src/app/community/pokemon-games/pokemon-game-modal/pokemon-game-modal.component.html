@@ -1,0 +1,19 @@
+@if (selectedPokemonGame(); as selectedPokemonGame) {
+  <div class="modal">
+    <div class="modal-content" appClickedOutside (clickedOutside)="close.emit()">
+      <app-close-button (click)="close.emit()"/>
+      <h2>{{ selectedPokemonGame.name }}</h2>
+      <p>{{ selectedPokemonGame.description }}</p>
+      <img [ngSrc]="'/community/pokemon-games/' + selectedPokemonGame.img1 | imageUrl" [alt]="selectedPokemonGame.name" class="modal-image" width="600" height="600">
+      @if (selectedPokemonGame.img2) {
+      <img [ngSrc]="'/community/pokemon-games/' + selectedPokemonGame.img2 | imageUrl" [alt]="selectedPokemonGame.name" class="modal-image" width="600" height="600">
+      }
+      @if (selectedPokemonGame.img3) {
+      <img [ngSrc]="'/community/pokemon-games/' + selectedPokemonGame.img3 | imageUrl" [alt]="selectedPokemonGame.name" class="modal-image" width="600" height="600">
+      }
+      <p>{{ selectedPokemonGame.fraserdescription }}</p>
+      <div [ngStyle]="{'padding-bottom': '30px'}"></div>
+      <app-rating-bar [rating]="{id: selectedPokemonGame.id, ratings: selectedPokemonGame.rating}" />
+    </div>
+  </div>
+}

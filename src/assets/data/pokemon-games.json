@@ -1,0 +1,204 @@
+{
+  "pokemonGames": [
+    {
+      "img1": "red.webp",
+      "img2": "blue.webp",
+      "img3": "yellow.webp",
+      "name": "Pokemon Red/Blue/Yellow",
+      "description": "You’ve clearly played this game before. I’m pretty sure most of the world has at this point. Play this for raw nostalgia. It is rough around the edges, but it is an alarmingly deep and complex RPG aimed at children from the 1990s. It can also run on pretty much anything, I’m sure you could play it on a smart fridge if you tried hard enough. It features a super spread of Pokémon that you all know, and the puzzles are all the same as you remember. Have a blast and zoom through this. Treat yourself to the missingno cheat if you want to. Go the extra mile and play Yellow to get all the starters.",
+      "description2": "Psychic type is alarmingly overpowered, so Kadabra can easily sweep a good portion of the game. The puzzles are notably janky, especially Vermillion gym. The sprites look a bit crunchy, sorry Golbat.",
+      "fraserdescription": "It's sooooo janky. Getting wrapped by ekans was no joke.",
+      "id": "a99c84f0-a545-455e-80de-0c9f0bb48a90",
+      "newsletter": true,
+      "timestamp": "30-12-2026"
+    },
+    {
+      "img1": "gold.webp",
+      "img2": "silver.webp",
+      "img3": "crystal.webp",
+      "name": "Pokemon Gold/Silver/Crystal",
+      "description": "This is an actual marvel of a Pokemon game- two regions in one game? What an absolute treat. Some highlights of locations: National Park, Lake of Rage and Azalea Town for me. This game adds some great Pokémon and you have to search high and low to find them. You can also pick your route midway through Johto which can encourage you to play the game differently each time. Crystal adds in both the option to be a girl and the first real attempt at storytelling. It has a huge ‘postgame’ and a cracker of a final match. See it through to the end.",
+      "description2": "People moan about the level curve but I’m not wading in on that youtube drama. Instead, I think unless you are really hunting for a different team, often I would end up with the same pokemon every time I played this. ",
+      "fraserdescription": "Great classic but I would recommend playing Heart Gold/Soul Silver first.",
+      "id": "ff9a8042-a854-4635-b82d-9fc9014ab2d4",
+      "newsletter": true,
+      "timestamp": "30-12-2026"
+    },
+    {
+      "img1": "ruby.webp",
+      "img2": "sapphire.webp",
+      "img3": "emerald.webp",
+      "name": "Pokemon Ruby/Sapphire/Emerald",
+      "description": "The energy when this game came out told you that this was a NEW experience. The game was so colourful and so loud (mainly the trumpet based soundtrack which slaps). The tropical theming gives this game a real difference, as well as a real freshness with a mixture of pokemon. Emerald is a slight upgrade, but you don’t miss out on too much if you play Ruby or Sapphire, bar the battle facilities if you care about that. I really like the energy of meteor falls. Rumours are that this is going to come out on switch soon. ",
+      "description2": "Don’t listen to the nonsense about there being too much water. Do however know that you will need to get yourself a tasty grass or electric type on your team or you will have to battle against the multitude of water type trainers in the end game. Victory road is oddly disappointing.",
+      "fraserdescription": "This generation has the best vibes.",
+      "id": "436122eb-adc3-4fde-ad4e-0ebf3947ac6d",
+      "newsletter": true,
+      "timestamp": "30-12-2026"
+    },
+    {
+      "img1": "firered.webp",
+      "img2": "leafgreen.webp",
+      "name": "Pokemon FireRed/LeafGreen",
+      "description": "This is the definitive way to play in Kanto. The graphical overhaul and updated way stats work mean that there is far more balance to the game. You can play this on the Nintendo switch. It also adds in nice little tweaks to the game so that there is more to long term fans. I really like the Sevii Islands which add some depth and Johto Pokémon to the end game. It also feels super satisfying to run about Kanto. The soundtrack slaps.",
+      "description2": "Has the weirdest way of dealing with post gen 1 Kanto evolutions. Poor poor Crobat is stuck in limbo until the post game. It also still leaves some jank in the game, but you love it so sip it down mmmmm tasty.",
+      "fraserdescription": "You'll have to grind 5-10 levels at victory road to deal with the Elite 4's level spike!",
+      "id": "e08bd00b-cb2d-4390-b878-7fd9326370ed",
+      "newsletter": true,
+      "timestamp": "30-12-2026"
+    },
+    {
+      "img1": "diamond.webp",
+      "img2": "pearl.webp",
+      "img3": "platinum.webp",
+      "name": "Pokemon Diamond/Pearl/Platinum",
+      "description": "This is the game I put the most into as a child. I understood how Pokemon ‘worked’ by this point, and had a good crack at the Pokedex. The new graphics add a layer of depth to the world which I don’t think has been matched. The music is peak and Eterna Forest takes me back. You will end up with almost the same Pokemon every play through, but that’s ok. We all like Luxray, Floatzel, Lucario, Rosarade, Infernape and others. Platinum is the version to play above all else, see below (it also adds little sprinkles of snow to other areas which is really cute).",
+      "description2": "I just don’t get why there are only TWO fire types used by the elite four fire leader in Diamond/Pearl. It is borderline unforgivable (ok I forgive you but still). Platinum fixes this to a good degree, so pop that bad lad.",
+      "fraserdescription": "Best soundtrack.",
+      "id": "c888f5c9-f9ae-4dc2-99cd-c0f90c98ff2d",
+      "newsletter": true,
+      "timestamp": "30-12-2026"
+    },
+    {
+      "img1": "heartgold.webp",
+      "img2": "soulsilver.webp",
+      "name": "Pokemon HeartGold/SoulSilver",
+      "description": "This is perhaps the prettiest sprite work I have seen on the DS. The range of colours on display are a marvel, especially in Bellchime Trail. It retells the game of gen 2 with a staggering amount of love and care and I probably put this game as the reason I didn’t do as well as I should have done in my AS exams. If you played gen 2 as a child this will sing to your soul. If you didn’t, this game will draw you in with the following pokmeon, trendy place cards before you visit an area and staggering amount of content.",
+      "description2": "It still has gen 2’s flaws, so they aren’t solved here. Also would it have hurt to put Houndour in Johto? If you can get a version with a Pokewalker, you’ve got too much cash to spend on Pokemon products and I respect that.",
+      "fraserdescription": "My personal fave. Your pokemon follow you around!",
+      "id": "2a923f59-46d1-4310-8f9b-4e03d4c5c2db",
+      "newsletter": true,
+      "timestamp": "30-12-2026"
+    },
+    {
+      "img1": "black.webp",
+      "img2": "white.webp",
+      "name": "Pokemon Black/White",
+      "description": "This is going to be a new experience. No Pikachu/Gyarados/Zubat here. The camera in battle moves around and it is oddly addictive. It really adds momentum to the battle. Or it might have been the fact we played this secretly under the desk in 6th form. Anyway. There are some really great Pokemon designs here and the world building is excellent. It tells a compelling story and drops a sensational end game. The post game is also beefy and offers a challenge. I played this most recently when travelling in Japan, and it went up in my memories. I really like Carracosta, Elygem and Bisharp.",
+      "description2": "Yes you will go in pretty much a straight line all game. In reality though, you do that in every Pokemon game except Scarlet and Violet. What this does have though is some obnoxious Pokemon evolution levels. ",
+      "fraserdescription": "Great Pokedex! I made some of my favourite teams in this game.",
+      "id": "72ea1ef6-9966-4214-b7ed-15212304baa3",
+      "newsletter": true,
+      "timestamp": "30-12-2026"
+    },
+    {
+      "img1": "black2.webp",
+      "img2": "white2.webp",
+      "name": "Pokemon Black 2/White 2",
+      "description": "Isn’t this just the same as the first ones? Nah. Not by a long way. This is more a remix of the first Black/White, adds new areas, new routes and most significantly more Pokemon. This is the reason to play this game: There are so many choices and absolute cracking Pokemon at almost every turn. As will become apparent, one thing I really value in a Pokémon game is being able to replay it with an entirely different team. This will give you that chance. Treat yourself to a new Pokemon or six and watch them become your favourites. This game reinforced my love for Magnezone and gave me deep affection for Probopass who saved my first ever Nuzlocke of this game.",
+      "description2": "There is a significant amount of side content in this game, and the amount will only get more as we go from here. Some of it is good (the shopping street). Some of it is painful (the film studio).",
+      "fraserdescription": "Even better Pokedex than Black/White!",
+      "id": "1531dc70-2d9a-4c9f-a0fb-2757f5761a8e",
+      "newsletter": true,
+      "timestamp": "30-12-2026"
+    },
+    {
+      "img1": "x.webp",
+      "img2": "y.webp",
+      "name": "Pokemon X/Y",
+      "description": "You’ll absolutely breeze through this game with the new exp share which I quite like. It keeps the whole team trained up allowing you to change your Pokemon as you see fit. This game is the first mainline game to be in 3D and it really wears it on its sleeve. It uses snazzy camera angles at points to show off the areas and I think it works quite well. It has a great selection of Pokemon, though most are returning from old games. Some do get a new toy to play with due to the new fairy type. Soundtrack is great, the fossil pokemon are super and I really like Gourgeist. The story is also MAD and actually has like full on warfare and death. What a wild ride.",
+      "description2": "There aren’t many new Pokemon, which is a bit disappointing. The story also culminates with the same boss fight twice in a row.",
+      "fraserdescription": "The first big disappointment for me. It all felt a bit dumbed down.",
+      "id": "5bd1dd11-13c7-4190-9906-1adc2be5237b",
+      "newsletter": true,
+      "timestamp": "30-12-2026"
+    },
+    {
+      "img1": "omegaruby.webp",
+      "img2": "alphasapphire.webp",
+      "name": "Pokemon Omega Ruby/Alpha Sapphire",
+      "description": "This game looks and feels great. It takes the beautiful engine that X and Y made and tacks it onto a game with a little more meat. The Pokeradar allows for some neat encounters, and expands the dex in the post game. This is in effect gen 3 but with bells and whistles attached. However is it controversial to say that I prefer playing it this way? The mega evolutions feel well placed (bar one example- see below), the theming is unlike any other game and it genuinely feels like this game was made with love. I’m not sure what more Flygon needs to get some love, but as it didn’t get a mega evolution here, it will never happen. That ship has sailed.",
+      "description2": "The game gives you a free mega legendary about two thirds through the game, which I’m not sure is in the spirit of ‘earning’ your box legendary towards the end of the game. Also the battle frontier is teased right at the end with a little sign.",
+      "fraserdescription": "The soundtrack is noticeably worse than the originals. Could have been so much better.",
+      "id": "2c2d464c-fd27-4914-b45c-177ffdf4fa34",
+      "newsletter": true,
+      "timestamp": "30-12-2026"
+    },
+    {
+      "img1": "sun.webp",
+      "img2": "moon.webp",
+      "name": "Pokemon Sun/Moon",
+      "description": "Alola is entirely unique in its set up. Yes it goes essentially in a straight line, but as mentioned before, most of the games follow straight lines so it isn’t a huge deal for me. The design of the world and characters is standout here. The Pokemon genuinely feel like they fit the island. This is the introduction of regional variants as well- old Pokemon given new leases of life. And by life, we mean a new design, typing and vibes. Z moves are very gimmicky and honestly I forgot they were there most of the time. It also makes the very sensible decision to dispense with HM’s and have ‘ride Pokemon’ to do the exploration. This is by and large a great change, though the thought of being by a Machamp while shoving large boulders gives me feelings I’m not sure I can explain. Also it introduces canonical alternate universe aliens in the ultra beasts and a WILD denouement to the story.",
+      "description2": "Everyone LOVES to talk in this game, but get past the introduction and its fine. The biggest drawback is the Rotom Dex on the second screen. I can’t abide by it.",
+      "fraserdescription": "Love the vibes, soundtrack and location of these ones. Player character has a hilariously blank stare in all cutscenes.",
+      "id": "7de25874-25e2-4abd-98ce-0b7d31a6cf4b",
+      "newsletter": true,
+      "timestamp": "30-12-2026"
+    },
+    {
+      "img1": "ultrasun.webp",
+      "img2": "ultramoon.webp",
+      "name": "Pokemon Ultra Sun/Ultra Moon",
+      "description": "Take everything I just said, and then add two spicy changes. Firstly, the Pokemon variety in this game is SUPERB. This is game to replay again and again with different teams. You can try so many combinations, so this is the game to try them out on. Secondly the end game fight is an actual challenge if you go in unprepared and has an indecent use of organ to drop a fat beat. Oh boy. And then the post game is a little love letter to fans of the series. You will have to hang it out though, as this game isn’t short.",
+      "description2": "Rotom is still here, and he is still talking. There is also very little changed gameplay wise between regular and ultra, (unlike Black and Black 2), so really only play one. You’re not missing much unless you’re a keen bean like me.",
+      "fraserdescription": "Never played it!",
+      "id": "c86be9be-5c59-45e4-90db-d75cfabca92d",
+      "newsletter": true,
+      "timestamp": "30-12-2026"
+    },
+    {
+      "img1": "letsgopikachu.webp",
+      "img2": "letsgoeevee.webp",
+      "name": "Pokemon Let's Go Pikachu/Eevee",
+      "description": "This is an entirely unique game. The catching is taken from the mobile phone game Pokemon Go and honestly it is a nice change of pace if this is a return trip to Kanto. But it is also a great introduction to younger players and great first entry as the entire game can be played (and broken open) in co-op. Ergonomically I like that you can play this with one joy con. The soundtrack is slapping (shock), you can catch the whole dex on one game (ACTUAL shock) and Kanto is still fun to explore. The Pikachu/Eevee is outrageously overpowered with some bonkers moves.",
+      "description2": "There is some simplification of the battle system and they remove abilities. Would I like them here? Yes. Are they a dealbreaker? That’s for you to decide.",
+      "fraserdescription": "never played it! Looks very chill",
+      "id": "e4c7db2f-2f15-4fd2-9a9f-dfcf03e45af7",
+      "newsletter": true,
+      "timestamp": "30-12-2026"
+    },
+    {
+      "img1": "sword.webp",
+      "img2": "shield.webp",
+       "name": "Pokemon Sword/Shield",
+      "description": "The game is set in Pokemon Britain and that gets my juices going. It also tries something different with some open exploration and raid bosses. It almost works and lots of later games DNA is on display here. They dipped their toe in with a lot of things in this game and it is worth visiting for that alone. The new Pokemon are great and I have to shout out my boy Centiskorch for being a serious guy. I like the idea of Dynamax, by giving every Pokemon an opportunity to be mega. The DLC is not to be missed out here. Dynamax adventures are really fun and the world feels fleshed out. Does that mean the base game is missing something? A little, but don’t be too harsh on it. What is here is Pokemon through and through.",
+      "description2": "The story is perhaps the most nonsense it has been and will be. The ending is baffling. The post game characters are even weirder. Dynamax also just looks weird and I can’t really articulate why.",
+      "fraserdescription": "Worth it for the moment you challenge the gym leaders for its music. Everything else is pretty bad.",
+      "id": "ef5b63be-58d8-4c36-8612-fdfe12131d0b",
+      "newsletter": true,
+      "timestamp": "30-12-2026"
+    },
+    {
+      "img1": "brilliantdiamond.webp",
+      "img2": "shiningpearl.webp",
+      "name": "Pokemon Brilliant Diamond/Shining Pearl",
+      "description": "This game has so many nice little touches. The outfits are excellent (especially for the girl character), the expansion of the underground is thoughtful and the soundtrack is understandably ripping. It is great to back in Sinnoh and this game does that. It is painfully faithful to the originals, though the addition of using the Potetch to call Pokemon to do the HM moves is very welcome. 8 HM’s is too many. It also has following Pokemon which brings a closer connection to the team, while it gives away a Mew and Jirachi before the second gym if you have some save data from other games. Mad.",
+      "description2": "Firstly, this holds all the same flaws as the originals, so don’t expect any fire types. My biggest issue is that this game SHOULD have fixed these things. Ahh I just wish this game was 20% better. If you can, I’d still play Platinum, but this is a far more accessible version.",
+      "fraserdescription": "I was disappointed.",
+      "id": "34328ce0-2aa1-43f7-a367-0068cd195cd1",
+      "newsletter": true,
+      "timestamp": "30-12-2026"
+    },
+    {
+      "img1": "arceus.webp",
+      "name": "Pokemon Legends: Arceus",
+      "description": "That comment about new game DNA being in Sword and Shield? It has fully given birth here. Set in the ancient past of Sinnoh, this game has new catching and battle mechanics that bring a whole fresh experience. The catching is the more successful, and it really feels like you might be in danger facing some of these Pokemon. The battling adds some pace to the exploration, but the setting and soundtrack are the real stars here. It creates an atmosphere unmatched by any other Pokemon game on this list. The new Hisuian forms manage to bring new life to Pokemon, but a special mention goes out to Hisuian Voltorb for being a friend.",
+      "description2": "I’m not sure you get the same feeling of building a ‘team’ from this game. Are your Pokemon really partners going on a journey, or are you collecting to build a Pokedex?",
+      "fraserdescription": "I just think the game doesn't look good enough.",
+      "id": "18e4059a-c273-4385-b52a-bd9b83b56023",
+      "newsletter": true,
+      "timestamp": "30-12-2026"
+    },
+    {
+      "img1": "scarlet.webp",
+      "img2": "violet.webp",
+      "name": "Pokemon Scarlet/Violet",
+      "description": "Watch out here because I’m swinging: This is the Pokemon game I’ve sunk the most hours into, and it is really good. This is open world (mostly) and allows the player to discover the whole Paldea region if they want to after the introduction. The Pokemon variety is tasty and allows for a range of different teams. The world doesn’t scale to the player (so there are some areas with weak Pokemon and some with strong Pokemon), so it is hard to do whatever order you want, but I’m not sure it matters? It makes you look in every nook and cranny. Terastalisation is the most balanced ‘gimmick’ Game Freak have ever introduced and leads to some creative battles. Taking the dive into Area Zero and discovering Paradox Pokemon is very memorable. The DLC is excellent and superb value.",
+      "description2": "This game isn’t the smoothest on the original switch hardware. If you have a switch 2, play it on that.",
+      "fraserdescription": "Never played it!",
+      "id": "61704f92-505c-46c4-9116-66872682aa17",
+      "newsletter": true,
+      "timestamp": "30-12-2026"
+    },
+    {
+      "img1": "za.webp",
+      "name": "Pokemon Legends: Z-A",
+      "description": "The Pokemon Company keeps us guessing when it comes to games recently, and this is no exception. A return to Lumiose allows them to tell the story they surely wanted to tell in Pokemon Z, while also reintroducing mega evolutions to the fold. The new mega evolutions are very fun, and for the most part are on Pokemon that deserve them (E.g. Pyroar, Meganium) and some that don’t (Looking at you Mega Garchomp Z). The music is excellently jazzy and the battle system is completely different again. It is real time battling which certainly feels more involved and means you can’t relax during battles. The characters are compelling, if weird, and the climax to the story is suitably dramatic.",
+      "description2": "The game is only set in the city, so there is only so much they can do with those environments. The DLC is very grindy, but tells a cool story.",
+      "fraserdescription": "Never played it!",
+      "id": "5b46102e-0fde-4bef-a145-aaab44404040",
+      "newsletter": true,
+      "timestamp": "30-12-2026"
+    }
+  ]
+}

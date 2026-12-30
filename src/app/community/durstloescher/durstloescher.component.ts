@@ -3,7 +3,7 @@ import { NgOptimizedImage } from '@angular/common';
 import { HttpClient } from "@angular/common/http";
 import { switchMap } from 'rxjs';
 import {Durstloescher} from "./durstloescher.interface";
-import {DurstloescherModalComponent} from "./durstloescher-model/durstloescher-modal.component";
+import {DurstloescherModalComponent} from "./durstloescher-modal/durstloescher-modal.component";
 import {RatingHydrationService} from "../../utils/rating-bar/service/rating-hydration.service";
 import {ImageUrlPipe} from "../../utils/pipes/image-url.pipe";
 

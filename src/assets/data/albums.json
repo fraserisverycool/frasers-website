@@ -1,6 +1,31 @@
 {
   "albums": [
     {
+      "filename": "smerz-city.jpg",
+      "artist": "Smerz",
+      "name": "Big City Life",
+      "releaseyear": "2025",
+      "description": [
+        "This album is so cool. These girlies are just having fun! I love how it's kinda unserious but at the same time is has these really heartfelt moments. Listening to the album is very relaxing. Great if you're stoned! I love and adore the song 'You got time and i got money' because it's about True Romance. But also it's just funny like 'Street Style' when she starts by saying 'I was wearing jeans'."
+      ],
+      "topTracks": [
+        "Big city life",
+        "Roll the dice",
+        "Feisty",
+        "A thousand lies",
+        "You got time and I got money",
+        "Street Style",
+        "Imagine this"
+      ],
+      "tags": [
+        "magical",
+        "chill"
+      ],
+      "id": "c005209e-a28c-4add-b8b9-04d8f852381d",
+      "newsletter": false,
+      "timestamp": "30-12-2026"
+    },
+    {
       "filename": "poison-melting.jpg",
       "artist": "Poison Girl Friend",
       "name": "Melting Moment",
