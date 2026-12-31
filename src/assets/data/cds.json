@@ -407,7 +407,7 @@
       "description": "Found in a charity shop in my home town.",
       "image": "madonna-confessions.jpg",
       "id": "9dca8d29-1059-4a65-be12-57f58a8a2f22",
-      "newsletter": false,
+      "newsletter": true,
       "timestamp": "30-12-2026"
     },
     {
@@ -1007,7 +1007,7 @@
       "description": "I enjoy this album and found it in a charity shop. Check it out in the <a href=\"https://worldpeace.services/music/albums\">albums</a> section.",
       "image": "villagers-awayland.jpg",
       "id": "d2344025-b5ad-47d1-889a-fbd649aaf1d1",
-      "newsletter": false,
+      "newsletter": true,
       "timestamp": "30-12-2026"
     },
     {
@@ -1017,7 +1017,7 @@
       "description": "Album I loved as a child. Found in my parent's attic.",
       "image": "coldplay-rush.jpg",
       "id": "e13ede84-b02c-4623-b598-5cbc2ebfad97",
-      "newsletter": false,
+      "newsletter": true,
       "timestamp": "30-12-2026"
     },
     {
@@ -1027,7 +1027,7 @@
       "description": "Bought it from the man himself at a festival long ago.",
       "image": "moddi-floriography.jpg",
       "id": "8a887a1e-2097-49d5-8384-dcbfbd898985",
-      "newsletter": false,
+      "newsletter": true,
       "timestamp": "30-12-2026"
     },
     {
@@ -1417,7 +1417,7 @@
       "description": "Classic, found it in a charity shop.",
       "image": "norah-come.jpg",
       "id": "57700520-a615-40fc-a404-ba928dd67c01",
-      "newsletter": false,
+      "newsletter": true,
       "timestamp": "30-12-2026"
     },
     {

@@ -6,7 +6,13 @@ import { catchError, filter, map, of, switchMap } from 'rxjs';
 import {Entry, Newsletter} from "../newsletter.interface";
 import {ImageUrlPipe} from "../../utils/pipes/image-url.pipe";
 import {NewsletterService} from "../service/newsletter.service";
-import {getNewsletterContentClass, getNewsletterContentName} from "../newsletter.config";
+import {getNewsletterContentClass, getNewsletterContentName, getNewsletterSectionName} from "../newsletter.config";
+
+export interface TocSection {
+  type: string;
+  sectionTitle: string;
+  items: { index: number; title: string }[];
+}
 
 @Component({
     selector: 'app-newsletter',
@@ -38,5 +44,38 @@ export default class NewsletterComponent {
 
   getName(type: string): string {
     return getNewsletterContentName(type);
+  }
+
+  getEntryTitle(entry: Entry): string {
+    const typeName = this.getName(entry.type);
+    return entry.title ? `${typeName}: ${entry.title}` : typeName;
+  }
+
+  getTocSections(entries: Entry[] | undefined): TocSection[] {
+    if (!entries || entries.length === 0) {
+      return [];
+    }
+    const sectionsMap = new Map<string, TocSection>();
+    entries.forEach((entry, index) => {
+      const type = entry.type;
+      if (!sectionsMap.has(type)) {
+        sectionsMap.set(type, {
+          type,
+          sectionTitle: getNewsletterSectionName(type),
+          items: []
+        });
+      }
+      const itemTitle = entry.title || this.getName(type);
+      sectionsMap.get(type)!.items.push({ index, title: itemTitle });
+    });
+    return Array.from(sectionsMap.values());
+  }
+
+  scrollToEntry(event: Event, id: string): void {
+    event.preventDefault();
+    const element = document.getElementById(id);
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+    }
   }
 }

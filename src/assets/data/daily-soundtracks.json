@@ -9,212 +9,263 @@
   ],
   "dailysoundtracks": [
     {
-      "artist": "",
-      "album": "",
-      "track": "",
-      "description": "",
-      "link": "",
+      "artist": "HorsegiirL",
+      "album": "Nature is Healing",
+      "track": "Nature is Healing",
+      "description": "Such a cute and funny song. I love the shout out to all the plants and animals at the end. You're amazing!",
+      "link": "https://www.youtube.com/watch?v=P2BeMNqmQ04",
       "game": false,
       "day": "31-07-2027",
       "id": "37b13e4e-8163-4cdc-b611-00bf485b33c9",
       "newsletter": false,
-      "filename": "",
-      "tags": []
+      "filename": "nature-is-healing.mp3",
+      "tags": [
+        "chill",
+        "magical",
+        "special vibes"
+      ]
     },
     {
-      "artist": "",
-      "album": "",
-      "track": "",
-      "description": "",
-      "link": "",
+      "artist": "Quintus Project",
+      "album": "Moments",
+      "track": "Night Flight",
+      "description": "Amazing track that I heard on NTS radio. Perfect for driving at sunset.",
+      "link": "https://www.youtube.com/watch?v=iGfBAk8UyPc",
       "game": false,
       "day": "30-07-2027",
       "id": "2a2ff5ed-2a58-4aeb-a16e-a84e9d99efff",
       "newsletter": false,
-      "filename": "",
-      "tags": []
+      "filename": "night-flight.mp3",
+      "tags": [
+        "chill",
+        "electronic"
+      ]
     },
     {
-      "artist": "",
-      "album": "",
-      "track": "",
-      "description": "",
-      "link": "",
+      "artist": "Dave Bixby",
+      "album": "Lost Songs Found",
+      "track": "Transform Dreams Into Reality",
+      "description": "Beautiful, beautiful music that I heard on NTS radio. This music has carried me through 2026. I don't know the name of the vocalist.",
+      "link": "https://www.youtube.com/watch?v=3BzLDY_fdbY",
       "game": false,
       "day": "29-07-2027",
       "id": "c67874c0-30dd-4087-8b8e-3352f7b5d139",
       "newsletter": false,
-      "filename": "",
-      "tags": []
+      "filename": "transform-dreams-into-reality.mp3",
+      "tags": [
+        "magical",
+        "chill"
+      ]
     },
     {
-      "artist": "",
-      "album": "",
-      "track": "",
-      "description": "",
-      "link": "",
+      "artist": "Hemlocke Springs",
+      "album": "The apple tree under the sea",
+      "track": "Head, shoulders, knees and ankles",
+      "description": "Wild pop song with very in-your-face energy. Feels like something is escalating!",
+      "link": "https://www.youtube.com/watch?v=JORp3zTJKfM",
       "game": false,
       "day": "28-07-2027",
       "id": "5bdd4bf5-3f90-4d6d-9a10-a63f53f6ef0d",
       "newsletter": false,
-      "filename": "",
-      "tags": []
+      "filename": "heads-shoulders-knees-and-ankles.mp3",
+      "tags": [
+        "pop",
+        "magical",
+        "wild shit"
+      ]
     },
     {
-      "artist": "",
-      "album": "",
-      "track": "",
-      "description": "",
-      "link": "",
-      "game": false,
+      "artist": "Akifumi Tada",
+      "album": "Bomberman 64",
+      "track": "Blue Resort",
+      "description": "Surprisingly complex and delightfully chill track from Bomberman 64. Very underrated soundtrack. Shoutouts to Franz for telling me about it.",
+      "link": "https://www.youtube.com/watch?v=kLU2JA1XBG8",
+      "game": true,
       "day": "27-07-2027",
       "id": "af6a99be-36ec-466d-ac5b-c1c32fe4fbb0",
       "newsletter": false,
-      "filename": "",
-      "tags": []
+      "filename": "blue-resort.mp3",
+      "tags": [
+        "other",
+        "chill"
+      ]
     },
     {
-      "artist": "",
-      "album": "",
-      "track": "",
-      "description": "",
-      "link": "",
-      "game": false,
+      "artist": "Sachio Ogawa",
+      "album": "Sega Bass Fishing",
+      "track": "Feel the Heat",
+      "description": "Huge bop from an old arcade fishing game.",
+      "link": "https://www.youtube.com/watch?v=K7tT1RiGOT0",
+      "game": true,
       "day": "26-07-2027",
       "id": "3410cb1b-402b-4dcf-8977-bc12b813810b",
       "newsletter": false,
-      "filename": "",
-      "tags": []
+      "filename": "feel-the-heat.mp3",
+      "tags": [
+        "party",
+        "other"
+      ]
     },
     {
-      "artist": "",
-      "album": "",
-      "track": "",
-      "description": "",
-      "link": "",
-      "game": false,
+      "artist": "Rémi Gazel",
+      "album": "Rayman 1",
+      "track": "Harmony",
+      "description": "This music played in 'Bandland', the part of the game where you realise this game is fucking impossible. I loved it as a child.",
+      "link": "https://www.youtube.com/watch?v=8hs7Fx-azs4",
+      "game": true,
       "day": "25-07-2027",
       "id": "465f78b2-5ab9-4ec6-9343-b6d8bac86a3d",
       "newsletter": false,
-      "filename": "",
-      "tags": []
+      "filename": "harmony.mp3",
+      "tags": [
+        "chill",
+        "other"
+      ]
     },
     {
-      "artist": "",
-      "album": "",
-      "track": "",
-      "description": "",
-      "link": "",
-      "game": false,
+      "artist": "Richard Jacques",
+      "album": "Sonic 3D Blast (Saturn)",
+      "track": "Panic Puppet Zone (Act 2)",
+      "description": "Wow this track from this obscure Sonic game goes so hard. I learned about it because it was sampled by 'Death's dynamic shroud', an experimental electronic band.",
+      "link": "https://www.youtube.com/watch?v=QfdT7NbJgfg",
+      "game": true,
       "day": "24-07-2027",
       "id": "63dd599c-ebb3-425d-8d00-055de3328bde",
       "newsletter": false,
-      "filename": "",
-      "tags": []
+      "filename": "panic-puppet-zone.mp3",
+      "tags": [
+        "party",
+        "sonic"
+      ]
     },
     {
-      "artist": "",
-      "album": "",
-      "track": "",
-      "description": "",
-      "link": "",
-      "game": false,
+      "artist": "Junko Shiratsu, Mariko Nanba",
+      "album": "Knuckle Chaotix",
+      "track": "Door Into Summer",
+      "description": "Great feel-good genesis music from this obscure Sonic game.",
+      "link": "https://www.youtube.com/watch?v=F-axPO7pwgg",
+      "game": true,
       "day": "23-07-2027",
       "id": "a5216d75-cac2-4c7c-be0b-b684943883ed",
       "newsletter": false,
-      "filename": "",
-      "tags": []
+      "filename": "door-into-summer.mp3",
+      "tags": [
+        "funky",
+        "sonic"
+      ]
     },
     {
-      "artist": "",
-      "album": "",
-      "track": "",
-      "description": "",
-      "link": "",
-      "game": false,
+      "artist": "Masaya Kuzume",
+      "album": "Panel de Pon",
+      "track": "Where Evil Sleeps (Cordelia's Stage)",
+      "description": "The final boss of this puzzle game from Japan. Very intense.",
+      "link": "https://www.youtube.com/watch?v=Yy5BgGkg4dM",
+      "game": true,
       "day": "22-07-2027",
       "id": "eb98b573-5194-4713-80e3-5c4ac272030f",
       "newsletter": false,
-      "filename": "",
-      "tags": []
+      "filename": "where-evil-sleeps.mp3",
+      "tags": [
+        "other",
+        "intense"
+      ]
     },
     {
-      "artist": "",
-      "album": "",
-      "track": "",
-      "description": "",
-      "link": "",
-      "game": false,
+      "artist": "Hidehito Aoki",
+      "album": "Revelations: Persona",
+      "track": "Police Station",
+      "description": "I recently learned that the original Persona game had some absolute bangers in it.",
+      "link": "https://www.youtube.com/watch?v=HS-JxU3jgHQ",
+      "game": true,
       "day": "21-07-2027",
       "id": "7ee12148-4def-4faf-aff5-5ed23952402d",
       "newsletter": false,
-      "filename": "",
-      "tags": []
+      "filename": "police-station.mp3",
+      "tags": [
+        "intense",
+        "other"
+      ]
     },
     {
-      "artist": "",
-      "album": "",
-      "track": "",
-      "description": "",
-      "link": "",
+      "artist": "Michael Kiwanuka",
+      "album": "Fudge",
+      "track": "Just Another Moment",
+      "description": "Great groove and amazing, lush strings to carry you to the end. Perfect music for Tempelhofer Feld.",
+      "link": "https://www.youtube.com/watch?v=cg07l_gHAAw",
       "game": false,
       "day": "20-07-2027",
       "id": "9f3b707d-50c5-4cd2-bbbf-4af3d5188ed8",
       "newsletter": false,
-      "filename": "",
-      "tags": []
+      "filename": "just-another-moment.mp3",
+      "tags": [
+        "singer-songwriter",
+        "chill"
+      ]
     },
     {
-      "artist": "",
-      "album": "",
-      "track": "",
-      "description": "",
-      "link": "",
-      "game": false,
+      "artist": "Yoshie Takayanagi, Yoshie Arakawa",
+      "album": "Tekken 2",
+      "track": "Emotionless Passion",
+      "description": "Crazy good version of Kazuya's theme from an early Tekken. It's so intense.",
+      "link": "https://www.youtube.com/watch?v=scsHQiTE6dE",
+      "game": true,
       "day": "19-07-2027",
       "id": "0d251948-32c2-45db-a658-90b6154003c8",
       "newsletter": false,
-      "filename": "",
-      "tags": []
+      "filename": "emotionless-passion.mp3",
+      "tags": [
+        "intense",
+        "other"
+      ]
     },
     {
-      "artist": "",
-      "album": "",
-      "track": "",
-      "description": "",
-      "link": "",
+      "artist": "Andrew Bird",
+      "album": "Inside Problems",
+      "track": "Underlands",
+      "description": "Nice track about going to hang out underground when it all goes to shit",
+      "link": "https://www.youtube.com/watch?v=_AtwRnffZsA",
       "game": false,
       "day": "18-07-2027",
       "id": "3f845db4-161c-4f4b-be43-505c8f8204df",
       "newsletter": false,
-      "filename": "",
-      "tags": []
+      "filename": "underlands.mp3",
+      "tags": [
+        "indie",
+        "singer-songwriter",
+        "chill"
+      ]
     },
     {
-      "artist": "",
-      "album": "",
-      "track": "",
-      "description": "",
-      "link": "",
-      "game": false,
+      "artist": "Kenji Yamamoto, Masaru Tajima",
+      "album": "Galactic Pinball",
+      "track": "Colony",
+      "description": "Great, intense track from the Virtual Boy of all places.",
+      "link": "https://www.youtube.com/watch?v=IICt0PIS2t8",
+      "game": true,
       "day": "17-07-2027",
       "id": "c4014e6a-4e8e-4729-80a1-370cb69f8265",
       "newsletter": false,
-      "filename": "",
-      "tags": []
+      "filename": "colony.mp3",
+      "tags": [
+        "intense",
+        "other"
+      ]
     },
     {
-      "artist": "",
-      "album": "",
-      "track": "",
-      "description": "",
-      "link": "",
-      "game": false,
+      "artist": "Ryo Nagamatsu",
+      "album": "Nintendo Land",
+      "track": "Octopus Dance - Stage",
+      "description": "A super fun rhythm game in the iconic Nintendo Land. It's a 5 minute track that really takes you places. I love it.",
+      "link": "https://www.youtube.com/watch?v=EIKFzp57YF8",
+      "game": true,
       "day": "16-07-2027",
       "id": "ebda2b72-c5a2-4815-b44c-9c1aa45eae1c",
       "newsletter": false,
-      "filename": "",
-      "tags": []
+      "filename": "octopus-dance.mp3",
+      "tags": [
+        "other",
+        "party"
+      ]
     },
     {
       "artist": "Koji Kondo, Masato Ohashi, Hayato Sato, Kairi Hamada, Rika Hayashi",

@@ -26,7 +26,7 @@ def mapTitle(type):
   elif type == "SOUNDTRACK":
     return "Nintendo Soundtrack Review"
   elif type == "CONCERT":
-    return "Concert"
+    return "Concert Review"
   elif type == "BOOK":
     return "Book Review"
   elif type == "GALLERY":
@@ -51,14 +51,62 @@ def mapTitle(type):
     return "Soundtrack of the day"
   elif type == "NINTENDO_PLAYLIST":
     return "New Nintendo Playlist"
+  elif type == "PLAYLIST":
+    return "New Playlist"
   else:
     return type
 
 
+def mapSectionTitle(type):
+  if type == "GAME":
+    return "Game Reviews"
+  elif type == "FILM":
+    return "Film Reviews"
+  elif type == "TVSHOW":
+    return "TV Show Reviews"
+  elif type == "ALBUM":
+    return "Album Reviews"
+  elif type == "SOUNDTRACK":
+    return "Nintendo Soundtrack Reviews"
+  elif type == "CONCERT":
+    return "Concert Reviews"
+  elif type == "BOOK":
+    return "Book Reviews"
+  elif type == "GALLERY":
+    return "New Photos in the Gallery"
+  elif type == "VIDEO":
+    return "Fun videos for your entertainment"
+  elif type == "CD":
+    return "New CDs"
+  elif type == "DURSTLOESCHER":
+    return "Durstloescher Reviews from Anni"
+  elif type == "MARIOKART":
+    return "Mario Kart Track Reviews"
+  elif type == "STITCH":
+    return "New Cross Stitches"
+  elif type == "MIX":
+    return "New Mixes"
+  elif type == "KK":
+    return "KK Song Reviews"
+  elif type == "CHARACTER_DECO":
+    return "Smash character decorations in my house"
+  elif type == "DAILY_SOUNDTRACK":
+    return "Soundtracks of the day"
+  elif type == "NINTENDO_PLAYLIST":
+    return "New Nintendo Playlists"
+  elif type == "PLAYLIST":
+    return "New Playlists"
+  else:
+    return mapTitle(type)
+
+
 def create_feed_entry(newsletter):
+  sections_map = {}
   entries = []
-  for entry in newsletter['entries']:
-    type = mapTitle(entry["type"])
+  for i, entry in enumerate(newsletter.get('entries', [])):
+    entry_type = entry.get("type", "")
+    type = mapTitle(entry_type)
+    section_title = mapSectionTitle(entry_type)
     title = f'<h3>{entry["title"]}</h3>' if entry.get('title') else ''
     metadata = f'<p><em>{entry.get("metadata")}</em></p>' if entry.get('metadata') else ''
     if isinstance(entry.get('description', []), list):
@@ -66,17 +114,41 @@ def create_feed_entry(newsletter):
     else:
       description = entry.get('description', '')
     img_tag = f'<img src="https://worldpeace.services/images/{entry.get("image", "")}">' if entry.get('image') else ''
+
+    toc_title = entry.get('title') if entry.get('title') else type
+    if entry_type not in sections_map:
+      sections_map[entry_type] = {
+        'title': section_title,
+        'items': []
+      }
+    sections_map[entry_type]['items'].append(f'<li><a href="#entry-{i}">{toc_title}</a></li>')
+
     entries.append(f'''
-            <h2>{type}</h2>
+            <h2 id="entry-{i}">{type}</h2>
             {title}
             {metadata}
             <p>{description}</p>
             {img_tag}
         ''')
 
+  toc_html = ""
+  if sections_map:
+    sections_html = []
+    for section in sections_map.values():
+      sections_html.append(f'''
+            <h3>{section['title']}</h3>
+            <ul>
+                {''.join(section['items'])}
+            </ul>
+        ''')
+    toc_html = f'''
+            <h2>New content on the website</h2>
+            {''.join(sections_html)}
+        '''
+
   newsletter_description = '<br>'.join(newsletter.get('description', []))
 
-  description = f'<p>{newsletter_description}</p>' + '\n'.join(entries) + '\n<h3>And don\'t forget... an archive of "Soundtrack of the Day" updates are on the website!</h3>'
+  description = f'<p>{newsletter_description}</p>' + toc_html + '\n'.join(entries) + '\n<h3>And don\'t forget... an archive of "Soundtrack of the Day" updates are on the website!</h3>'
 
   # Use the date from the timestamp but the current time
   date_part = datetime.datetime.strptime(newsletter['timestamp'], "%d-%m-%Y").date()

@@ -55,6 +55,61 @@
   z-index: 2;
 }
 
+.toc-container {
+  border: 2px solid #32130b;
+  border-radius: 7px;
+  padding: 15px 20px;
+  margin-bottom: 25px;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.5);
+  position: relative;
+  z-index: 2;
+}
+
+.toc-title {
+  font-size: 20px;
+  font-weight: bold;
+  text-align: left;
+  margin-bottom: 12px;
+  color: #32130b;
+}
+
+.toc-section {
+  margin-bottom: 12px;
+}
+
+.toc-section:last-child {
+  margin-bottom: 0;
+}
+
+.toc-section-title {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 0 0 6px 0;
+  color: #32130b;
+}
+
+.toc-list {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin: 0;
+}
+
+.toc-item {
+  margin-bottom: 4px;
+  font-size: 15px;
+}
+
+.toc-item a {
+  color: #32130b;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.toc-item a:hover {
+  color: #aa691d;
+}
+
 .entry {
   border: 2px solid #32130b;
   border-radius: 7px;

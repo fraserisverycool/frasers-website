@@ -8,7 +8,7 @@
       "year": "2026",
       "release": "2025",
       "id": "49cda99c-7518-4d41-91e7-e45fcd80cb0d",
-      "newsletter": false,
+      "newsletter": true,
       "timestamp": "30-12-2026"
     },
     {
@@ -19,7 +19,7 @@
       "year": "2026",
       "release": "2026",
       "id": "99fa56a5-cef6-4ef1-8e3f-01d7bd00ae8d",
-      "newsletter": false,
+      "newsletter": true,
       "timestamp": "30-12-2026"
     },
     {
@@ -30,7 +30,7 @@
       "year": "2026",
       "release": "2001",
       "id": "58239ccf-7c39-44bf-9d73-a0dc0cd021d1",
-      "newsletter": false,
+      "newsletter": true,
       "timestamp": "30-12-2026"
     },
     {

@@ -44,10 +44,36 @@ export const NEWSLETTER_CONTENT_NAME_MAP: Record<NewsletterContent | string, str
   [NewsletterContent.NINTENDO_PLAYLIST]: 'New Nintendo Playlist',
 };
 
+export const NEWSLETTER_SECTION_NAME_MAP: Record<NewsletterContent | string, string> = {
+  [NewsletterContent.GAME]: 'Game Reviews',
+  [NewsletterContent.FILM]: 'Film Reviews',
+  [NewsletterContent.TVSHOW]: 'TV Show Reviews',
+  [NewsletterContent.ALBUM]: 'Album Reviews',
+  [NewsletterContent.PLAYLIST]: 'New Playlists',
+  [NewsletterContent.SOUNDTRACK]: 'Nintendo Soundtrack Reviews',
+  [NewsletterContent.BOOK]: 'Book Reviews',
+  [NewsletterContent.GALLERY]: 'New Photos in the Gallery',
+  [NewsletterContent.VIDEO]: 'Fun videos for your entertainment',
+  [NewsletterContent.CD]: 'New CDs',
+  [NewsletterContent.DURSTLOESCHER]: 'Durstloescher Reviews from Anni',
+  [NewsletterContent.MARIOKART]: 'Mario Kart Track Reviews',
+  [NewsletterContent.STITCH]: 'New Cross Stitches',
+  [NewsletterContent.MIX]: 'New Mixes',
+  [NewsletterContent.CONCERT]: 'Concert Reviews',
+  [NewsletterContent.KK]: 'KK Song Reviews',
+  [NewsletterContent.CHARACTER_DECO]: 'Smash character decorations in my house',
+  [NewsletterContent.DAILY_SOUNDTRACK]: 'Soundtracks of the day',
+  [NewsletterContent.NINTENDO_PLAYLIST]: 'New Nintendo Playlists',
+};
+
 export function getNewsletterContentClass(type: NewsletterContent | string): string {
   return NEWSLETTER_CONTENT_CLASS_MAP[type] || 'entry';
 }
 
 export function getNewsletterContentName(type: NewsletterContent | string): string {
   return NEWSLETTER_CONTENT_NAME_MAP[type] || type;
+}
+
+export function getNewsletterSectionName(type: NewsletterContent | string): string {
+  return NEWSLETTER_SECTION_NAME_MAP[type] || getNewsletterContentName(type);
 }

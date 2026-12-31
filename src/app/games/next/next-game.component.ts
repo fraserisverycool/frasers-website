@@ -8,29 +8,23 @@ import { Component } from '@angular/core';
 })
 export default class NextGameComponent {
   readonly playstationgames = [
-    'Sable',
-    'Tinykin',
     'Hardspace Shipbreaker',
     'Humanity',
-    'Clair Obscur: Expedition 33'
+    "Baldur's Gate 3",
+    'GTA IV'
   ];
   readonly switchgames = [
     'Unsighted',
     'Live a Live',
-    'Mega Man Battle Network',
     'Garden Story',
     'Oneshot',
     'Paranormasight',
     'Psuedoregalia',
-    'Unicorn Overlord',
     'Duelists of Eden',
-    'Morsels',
-    'Iconoclasts',
-    'Shinobi: Art of Vengeance'
+    'Windswept'
   ];
   readonly pcgames = [
     'Papers Please',
-    'Road Warden',
     'Misericorde',
     'Lunistice',
     'Pokemon Infinite Fusion',
@@ -38,7 +32,6 @@ export default class NextGameComponent {
     'Yellow Taxi Goes Vroom',
     'Zeroranger',
     'Quantum Witch',
-    'Mouthwashing',
     'Arctic eggs',
     'Tactical breach wizards',
     'The Forgotten City',
@@ -46,6 +39,28 @@ export default class NextGameComponent {
     'The Dark Queen of Mortholme',
     'Noita',
     'Rimworld',
-    'Consume me'
+    'The Roottrees are Dead',
+    'Opus Magnum',
+    'Hypnospace Outlaw',
+    'Esoteric Ebb',
+    'Heart of the Tower',
+    'Rhythm Doctor',
+    'Taiyaki Fabulous Museum of Fish',
+    'D-Topia',
+    'Sir We Have an Orc Problem',
+    'Emuurom',
+    'Blood Letter',
+    'Sandustry',
+    "Wilmot's Warehouse",
+    'Future? No Thanks',
+    'Knytt Classic',
+    'Woim',
+    'Satisfactory',
+    'Lorelai and the Laser Eyes',
+    'Pengiun Colony',
+    'Foundation',
+    'Rayman Redemption',
+    'The Message From Deep Space',
+    'The Incident at Galley House'
   ];
 }

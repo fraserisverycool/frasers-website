@@ -18,8 +18,8 @@ export default class FilmsComponent implements OnInit {
 
   readonly films = signal<Film[]>([]);
   private originalFilms: Film[] = [];
-  readonly title = signal("Films Fraser has watched since 2013");
-  readonly filters = ["all", "2025", "2024", "2023", "random", "alphabetical", "release", "tv shows", "next"];
+  readonly title = signal("Films Fraser has watched since 2023");
+  readonly filters = ["all", "2026", "2025", "2024", "2023", "random", "alphabetical", "release", "tv shows", "next"];
 
   readonly searchTerm = signal('');
 
@@ -76,6 +76,10 @@ export default class FilmsComponent implements OnInit {
       case 'all':
         this.films.set(this.originalFilms);
         this.title.set("Films Fraser has watched since 2023");
+        break;
+      case '2026':
+        this.films.set(this.originalFilms.filter(film => film.year.includes('2026')));
+        this.title.set("Films Fraser watched in 2026");
         break;
       case '2025':
         this.films.set(this.originalFilms.filter(film => film.year.includes('2025')));

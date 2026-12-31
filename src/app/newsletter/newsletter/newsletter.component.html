@@ -9,8 +9,25 @@
           <p class="description">{{ paragraph }}</p>
         </div>
       }
+      @if (newsletter.entries && newsletter.entries.length > 0) {
+        <div class="toc-container">
+          <h2 class="toc-title">New content on the website</h2>
+          @for (section of getTocSections(newsletter.entries); track section.type) {
+            <div class="toc-section">
+              <h3 class="toc-section-title">{{ section.sectionTitle }}</h3>
+              <ul class="toc-list">
+                @for (item of section.items; track item.index) {
+                  <li class="toc-item">
+                    <a [href]="'#entry-' + item.index" (click)="scrollToEntry($event, 'entry-' + item.index)">{{ item.title }}</a>
+                  </li>
+                }
+              </ul>
+            </div>
+          }
+        </div>
+      }
       @for (entry of newsletter.entries; track entry; let i = $index) {
-        <div [ngClass]="['entry', getClass(entry)]">
+        <div [id]="'entry-' + i" [ngClass]="['entry', getClass(entry)]">
           <div [ngClass]="['special-title', getClass(entry)]">{{ getName(entry.type) }}</div>
           <h2 class="entry-title">{{ entry.title }}</h2>
           <p class="entry-metadata">{{ entry.metadata }}</p>
